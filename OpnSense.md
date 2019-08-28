@@ -6,6 +6,10 @@
 
 **Steps I took in Lab**
 
+1. Assigned Interfaces
+2. Set Interface IP addresses
+3. Configured OpnSense Gui with the System Wizard (Steps listed below)
+
 Use same password for OPNsense in browser as the firewall.
 
 Changed hostname to fw1-Lucas
