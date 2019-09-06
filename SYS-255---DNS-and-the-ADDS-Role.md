@@ -2,7 +2,7 @@
 
 I added ADDS roles and DNS roles by going to manage->add roles and features->and pick active directory domain services. This gives the server manager active directory tools and is the backbone of our new domain.
 
-I then promoted the server manager to a primary domain controller. MAKE SURE YOU SET THE HOSTNAME RIGHT. I made this mistake and it cost me much of my time. [[How to change hostname of primary domain controller]]
+I then promoted the server manager to a primary domain controller. MAKE SURE YOU SET THE HOSTNAME RIGHT. I made this mistake and it cost me much of my time.
 
 When you promote the active directory to domain controller with a .local domain you get an error saying "A Delegation for this DNS server cannot be created because the authoritative parent zone cannot be found". This is normal and is because of the .local domain. 
 
