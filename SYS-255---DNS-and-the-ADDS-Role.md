@@ -12,4 +12,4 @@ To create users on the domain all you have to do is right click on the AD DS and
 
 Finally, I added the workstation to the new domain. To do this you go to control panel -> System and Security -> System. I clicked on change settings and joined it into the new domain.
 
-[[Mistakes]]
+[[Mistakes ADDS]]
