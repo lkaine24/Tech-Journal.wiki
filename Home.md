@@ -1,6 +1,6 @@
 # Lucas' Tech Journal
 ## Course Journal
-* [[SYS255-F19]]
+* [[SYS255-F19 Lab1]]
 
 ***
 
