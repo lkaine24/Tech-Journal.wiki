@@ -15,3 +15,5 @@ In this lab, we went on our workstation and downloaded wireshark. We captured 3 
 
 
 It took me a while to figure out which server was the authoritative name server for step 4. I didn't know if it was the server listed in the Primary Name Server field or if it was the one listed in the authoritative mailbox field. In the end I chose the Primary Name Server because I'm fairly certain that it is the authoritative name server for edu domains. I got a reply that said "No such name" but that is normal because the server that I pinged doesn't exist.
+
+Common DNS record types source: https://ns1.com/resources/dns-types-records-servers-and-queries
