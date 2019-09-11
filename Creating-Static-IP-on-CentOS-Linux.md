@@ -6,16 +6,16 @@
 
 * Creating Static IP With nmtui Method
 
-- First you want to know your IP Address, the Netmask, Gateway IP address, DNS IP address, and your domain name.
+1. First you want to know your IP Address, the Netmask, Gateway IP address, DNS IP address, and your domain name.
 
-- Once these are known enter the command "nmtui". This will open a GUI.
+2. Once these are known enter the command "nmtui". This will open a GUI.
 
-- Press enter on "Edit a connection"
+3. Press enter on "Edit a connection"
 
-- Press enter on the connection you want to edit
+4. Press enter on the connection you want to edit
 
-- Change IPv4 config from Automatic to Manual
+5. Change IPv4 config from Automatic to Manual
 
-- Enter the IP Address, gateway IP address, DNS server IP address, and your domain. Then press ok.
+6. Enter the IP Address, gateway IP address, DNS server IP address, and your domain. Then press ok.
 
-- Finally, exit the GUI and restart the network with the command "systemctl restart network".
+7. Finally, exit the GUI and restart the network with the command "systemctl restart network".
