@@ -4,7 +4,7 @@
 
 
 
-*** Creating Static IP With nmtui Method ***
+** Creating Static IP With nmtui Method **
 
 1. First you want to know your IP Address, the Netmask, Gateway IP address, DNS IP address, and your domain name.
 
