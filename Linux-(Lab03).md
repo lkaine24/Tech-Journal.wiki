@@ -2,7 +2,7 @@
 
 First I connected the dhcp01 to my LAN.
 Next I signed in using root as the username and the default password: Ch@mpl@1n!19.
-I then configured the dhcp network settings using the [[nmtui]] method.
+I then configured the dhcp network settings using the nmtui method.
 
 IP Address = 10.0.5.3/24
 Gateway = 10.0.5.2
