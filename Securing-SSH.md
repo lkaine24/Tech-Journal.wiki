@@ -8,6 +8,6 @@ I scrolled down and changed PermitRootLogin from "yes" to "no".
 
 To test this, I tried to remotely login to dhcp01 via ssh on ad01.
 
-I then checked the logs by doing the command, "cat /var/log/secure | grep "not met".
+I then checked the logs by doing the command, "cat /var/log/secure | grep "not met"."
 
 Users are not allowed to login remotely to dhcp01 if their userid is lower than 1000.
