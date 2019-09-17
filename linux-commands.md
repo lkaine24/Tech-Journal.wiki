@@ -39,3 +39,7 @@ grep - search file for certain words
 su - become root user until you type "exit"
 
 sudo -i - become root user for extended period of time
+
+info - gives much more information about a command
+
+w - Find out who is currently logged into the computer
