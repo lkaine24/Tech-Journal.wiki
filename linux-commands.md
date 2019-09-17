@@ -31,3 +31,11 @@ history - shows history of command line entries
 ls -la ~ - shows hidden files
 
 cat - displays contents of file on screen
+
+cp current_directory destination_directory - copy
+
+grep - search file for certain words
+
+su - become root user until you type "exit"
+
+sudo -i - become root user for extended period of time
