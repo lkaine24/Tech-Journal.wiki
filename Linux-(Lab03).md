@@ -14,6 +14,8 @@ I added a user named "lucas.kaine" and changed the password.
    useradd lucas.kaine
    passwd lucas.kaine
 
+I then added this new user to the admin group on linux. I used the command "usermoad -aG wheel"
+
 Added an A record and a PTR record for dhcp01 on DNS manager. (Described in previous entries)
 
 I also connected remotely to dhcp01 from ad01 using the ssh command. In my case the command looks like "ssh lucas@dhcp01-lucas".
