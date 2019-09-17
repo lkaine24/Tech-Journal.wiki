@@ -15,7 +15,7 @@ Search domain = lucas.local
 
 hostname = dhcp01-lucas
 
-==============================================================
+=====================================================
 I added a user named "lucas.kaine" and changed the password.
 
    useradd lucas.kaine
