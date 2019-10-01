@@ -66,6 +66,7 @@ INSTALL ADDS ROLE
 
 - Manage -> Add Roles and Features
 - Server Roles -> Add Features. Active Directory Domain Services
+- Choose restart destination server option and select yes on the confirmation dialog
 - Reboot?
 
 PROMOTE AND CREATE NEW FOREST
@@ -83,6 +84,7 @@ DNS
 - Right click on reverse lookup zones and select new zone
 - Network ID: 10.0.5.0
 - Go back to A records, uncheck and apply PTR
+- **Later on I have to add dhcp A and PTR record**
 
 CREATE USERS
 
