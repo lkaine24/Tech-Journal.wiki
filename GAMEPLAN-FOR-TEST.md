@@ -18,8 +18,7 @@ Step 2. Set interface IP address
 - Select 2 to Set interface IP Address
 - Select 2 again to pick the WAN interface
 - Do not use DHCP to configure the WAN IPv4 address
-- Enter your address of 10.0.17.x, where X is your assigned /24 octet
-- You are using a 24 bit subnet mask
+- Enter your address of 10.0.17.x
 - For the WAN, your upstream gateway is 10.0.17.2
 - Use the gateway as your IPv4 name server as well
 - We will not be using IPv6, respond no when asked about DHCP.
@@ -29,8 +28,7 @@ Step 2. Set interface IP address
 - Select 2 again to configure the other Interface's IP Address
 - Select 1 to pick the LAN interface
 - We are not using DHCP
-- Your LAN IP Address is 10.0.5.2.  This is the same for every student.
-- You are using a 24 bit subnet mask
+- Your LAN IP Address is 10.0.5.2
 - You do not have an upstream LAN gateway (you are the gateway for the LAN).  Press <ENTER>
 - No DHCP
 - Press <ENTER> to bypass IPv6 configuration
@@ -141,5 +139,8 @@ CONFIGURE FIREWALL TO ALLOW DCHP REQUESTS
 ADD WKS TO DHCP
 
 - Go to workstation
+- Control Panel -> System and Security -> System -> Computer Name/Domain Changes
+- Computer name: wks01-lucas
+- Member of "lucas" domain
 - Go to IPv4 settings and move from manual IP addressing to automatic IP addressing
 
