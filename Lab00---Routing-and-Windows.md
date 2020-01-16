@@ -66,4 +66,4 @@ The main challenge I had in this lab was deliverable 5. For a while I was trying
 
 [[Containerization]]
 
-[[Cross Platform Authentication]]
+[[Infrastructure as Code]]
