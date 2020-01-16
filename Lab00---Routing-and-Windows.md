@@ -62,5 +62,7 @@ The main challenge I had in this lab was deliverable 5. For a while I was trying
 
 **Items to Research**
 [[sconfig]]
+
 [[Containerization]]
+
 [[Cross Platform Authentication]]
