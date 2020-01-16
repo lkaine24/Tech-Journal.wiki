@@ -61,6 +61,7 @@ Learned some new commands including Get-ADComputer, Get-ADUser, Get-DnsClientSer
 The main challenge I had in this lab was deliverable 5. For a while I was trying to use the command "Get-DnsServerResourceRecord" and changed the RRType parameter to PTR, but no records were showing up. Turns out all I had to do was change the ZoneName parameter to "5.0.10.in-addr.arpa". This time it worked.
 
 **Items to Research**
+
 [[sconfig]]
 
 [[Containerization]]
