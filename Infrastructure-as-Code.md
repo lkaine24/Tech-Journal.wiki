@@ -1,0 +1,3 @@
+This technique was created to prevent inconsistency among every system in a network. It allows IT teams to be able to test for bugs before deploying to their environments and prevents many common errors. This also allows for much more automation and generally is a much better model than configuring each system on their network manually.
+
+Source: https://docs.microsoft.com/en-us/azure/devops/learn/what-is-infrastructure-as-code
