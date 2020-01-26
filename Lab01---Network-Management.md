@@ -24,6 +24,8 @@ I then configured my nmon01 machine. I gave it an IP of 10.0.5.11, default gatew
 
 The next step in this lab was to install a SNMP server on web01. I copied the snmpd.conf into /etc/snmp/snmpd.conf/backup/snmpd.conf.bk. Then, I entered this into the config file-
 
+-------------------------------------------------
+
 com2sec myNetwork 10.0.5.0/24 SYS265
 
 group myROGroup v2c myNetwork
@@ -31,6 +33,8 @@ group myROGroup v2c myNetwork
 view all included .1 80
 
 access myROGroup "" any noauth exact all none none
+
+-------------------------------------------------
 
 After this, you enable and start the snmpd service with systemctl start snmpd and systemctl enable snmpd
 
