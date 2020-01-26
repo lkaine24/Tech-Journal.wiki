@@ -49,6 +49,9 @@ Add the SNMP service on ad01 through the add roles and features wizard, and SNMP
 To be able to use the snmp remote manager you have to start a Powershell session with ad01 from mgmt01. To do this, you enter the command, "Enter-PSSession ad01-lucas". Then to change the firewall rules, enter the command "Set-Net-FirewallRule - DisplayGroup "Remote Event Log Management". Then you can use the remote computer management. Select the services and applications dropdown, and select services. Right click on snmp service and select properties. Go to the security tab and enter the community string, which in this case is SYS265. Allow snmp packets from nmon01-lucas. Finally restart the SNMP service on ad01. All done!
 
 **Items to Research**
+
 [[Management Information Base]]
+
 [[Cacti]]
+
 [[SNMP Traps]]
