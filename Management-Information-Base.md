@@ -1,0 +1,3 @@
+A management information base is a hierarchical database. It is not only used by SNMP but is also used by RMON1. (remote monitoring 1). This database has a large amount of information on a device using OIDs. Each piece of information has a different OID. Information that can be include are things like hostnames, cpu usage, and much more.
+
+Source: https://www.techopedia.com/definition/8239/management-information-base-mib
