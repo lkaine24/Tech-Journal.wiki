@@ -1,6 +1,6 @@
 In this lab, we installed snmp services on our fw01, web01, and ad01. We received a new box, called nmon01 which we used as a network monitoring system.
 
-*Web01 Networking*
+**Web01 Networking**
 
 First, we networked web01:
 
