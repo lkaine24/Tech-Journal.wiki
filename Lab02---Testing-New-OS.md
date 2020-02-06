@@ -66,8 +66,8 @@ This is one of those labs where you spend 4 hours trying to figure something out
 
 **Items to Research**
 
-[CentOS8 Changes]
+[[CentOS8 Changes]]
 
-[nmcli]
+[[nmcli]]
 
-[Cockpit]
+[[Cockpit]]
