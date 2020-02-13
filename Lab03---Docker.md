@@ -16,4 +16,8 @@ network:
 
         addresses: [10.0.5.5]
 
-  version:2
+  version: 2
+
+**Change hostname Ubuntu**
+
+We then had to change the hostname of our system using hostnamectl. More specifically the command is hostnamectl set-hostname docker01-lucas.
