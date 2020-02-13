@@ -20,6 +20,14 @@ network:
 
   version: 2
 
+**Add Sudo User**
+
+This was also a bit different than in CentOS
+
+adduser "lucas"
+
+echo 'lucas ALL=(ALL) ALL' >> /etc/sudoers
+
 **Change hostname**
 
 We then had to change the hostname of our system using hostnamectl. More specifically the command is hostnamectl set-hostname docker01-lucas.
@@ -116,4 +124,35 @@ services:
 volumes:
 
   db_data: {}
+
+**Useful Docker Commands**
+
+docker version
+
+docker run
+
+docker-compose version
+
+"docker run --rm" This one runs a container, and then removes it
+
+"docker images" This one shows you the dockers currently running
+
+docker run -d -P
+
+"docker ps" This commands lists the dockers currently running
+
+docker stop
+
+
+**Challenges**
+
+During this lab, I had some trouble running my WordPress docker. This is because these files are very picky with syntax, and if there is even one tab in the .yml file it will break it. Even if there is a space in the wrong place, the file will break. Due to this it took me a couple tries to correctly format the file so I could use it.
+
+**Items to Research**
+
+[[Docker]]
+
+[[Container]]
+
+[[hostnamectl]]
 
