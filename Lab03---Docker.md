@@ -2,6 +2,8 @@ In this lab, we networked a new box called docker01. This time, it was a bit dif
 
 In Ubuntu, to change the static IP, I first had to vim into "/etc/netplan/50-cloud-init.yaml". The config file looked like this.
 
+**Networking**
+
 network:
 
   ethernets:
@@ -18,6 +20,61 @@ network:
 
   version: 2
 
-**Change hostname Ubuntu**
+**Change hostname**
 
 We then had to change the hostname of our system using hostnamectl. More specifically the command is hostnamectl set-hostname docker01-lucas.
+
+Reboot
+
+**Install Docker**
+
+sudo apt update
+
+sudo apt install apt-transport-https ca-certificiates curl software-properties-common
+
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+
+sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu bionic stable"
+
+sudo apt update
+
+apt-cache policy docker-ce
+
+sudo apt install docker-ce
+
+**Run Docker Hello_World as named user**
+
+sudo usermod -aG docker desired_user
+
+docker run hello-world
+
+**Docker Networking**
+
+Running docker run -d -P training/webapp python app.py starts a container, runs int in the background, prints the container ID, and publishes all exposed ports to random ports.
+
+Docker has port forwarding enabled. All traffic coming to port 32768 in my case, would go to the application listening on 5000/tcp. To allow this port through the firewall, you would type...
+
+firewall-cmd --zone=public --permanent --add-port=327698/tcp
+
+firewall-cmd --reload
+
+**Create WordPress Docker**
+
+Make a WordPress directory: mkdir my_wordpress
+
+Configure the file:
+
+version: '3.3'
+
+services:
+  db:
+    image: MySQL:5.7
+    volumes:
+      - db_data:/var/lib/MySQL
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: somewordpress
+      MYSQL_DATABASE: WordPress
+      MYSQL_USER
+
+
