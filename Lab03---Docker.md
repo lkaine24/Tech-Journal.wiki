@@ -4,11 +4,18 @@ In Ubuntu, to change the static IP, I first had to vim into "/etc/netplan/50-clo
 
 -------------------------------------------
 network:
+
    ethernets:
+
       ens160:
+
          addresses: [10.0.5.12/24]
+
          gateway4: 10.0.5.2
+
          nameservers:
+
             addresses: [10.0.5.5]
+
    version: 2
 ---------------------------------------------
