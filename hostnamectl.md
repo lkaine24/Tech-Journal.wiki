@@ -1,0 +1,3 @@
+hostnamectl is a command used for setting, viewing, and changing hostnames. To look at the current hostname you can use "hostnamectl status". To set a hostname you can use "hostnamectl set-hostname". To revert to the default hostname, you can use hostnamectl set-hostname "".
+
+source: https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/networking_guide/sec_configuring_host_names_using_hostnamectl
