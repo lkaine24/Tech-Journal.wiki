@@ -14,9 +14,7 @@ network:
          gateway4: 10.0.5.2
 
          nameservers:
-
             addresses: [10.0.5.5]
-
    version: 2
 
 ---------------------------------------------
