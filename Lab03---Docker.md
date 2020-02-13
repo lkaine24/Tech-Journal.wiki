@@ -3,10 +3,10 @@ In this lab, we networked a new box called docker01. This time, it was a bit dif
 In Ubuntu, to change the static IP, I first had to vim into "/etc/netplan/50-cloud-init.yaml". The config file looked like this.
 
 network:
-ethernets:
-ens160:
-addresses: 10.0.5.12/24
-gateway4:
-nameservers:
-addresses:
-version:2
+  ethernets:
+    ens160:
+      addresses: 10.0.5.12/24
+      gateway4:
+      nameservers:
+        addresses:
+  version:2
