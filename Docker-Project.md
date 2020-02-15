@@ -1,0 +1,27 @@
+Prerequisites: docker has to be installed
+
+**Make a directory for redmine**
+
+mkdir redmine
+
+cd redmine
+
+**Create and edit .yml file**
+
+vim stack.yml
+
+use this configuration: [[stack.yml]]
+
+**Add port 8080 to firewall**
+
+firewall-cmd --zone=public --permanent --add-port=8080/tcp
+
+firewall-cmd --reload
+
+**Compose stack.yml**
+
+Inside of the "redmine" directory, do the command:
+
+docker-compose -f stack.yml up
+
+
