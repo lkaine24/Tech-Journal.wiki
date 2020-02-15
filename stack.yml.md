@@ -1,31 +1,31 @@
 version: '3.1'
 
-services:
+  services:
 
-  redmine:
+    redmine:
 
-    image: redmine
+      image: redmine
 
-    restart: always
+      restart: always
 
-    ports:
+      ports:
 
-      - 8080:3000
+        - 8080:3000
 
-    environment:
+      environment:
 
-      REDMINE_DB_MYSQL: db
+        REDMINE_DB_MYSQL: db
+ 
+        REDMINE_DB_PASSWORD: BobTheBuilder123!
 
-      REDMINE_DB_PASSWORD: BobTheBuilder123!
+    db:
 
-  db:
+      image: mysql:5.7
 
-    image: mysql:5.7
+      restart: always
 
-    restart: always
+      environment:
 
-    environment:
+        MYSQL_ROOT_PASSWORD: BobTheBuilder123!
 
-      MYSQL_ROOT_PASSWORD: BobTheBuilder123!
-
-      MYSQL_DATABASE: redmine
+        MYSQL_DATABASE: redmine
