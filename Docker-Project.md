@@ -24,4 +24,6 @@ Inside of the "redmine" directory, do the command:
 
 docker-compose -f stack.yml up
 
+**Access GUI**
 
+From mgmt01 I accessed this gui by using this URL: http://docker01-lucas
