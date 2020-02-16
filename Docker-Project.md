@@ -20,7 +20,7 @@ firewall-cmd --reload
 
 **Compose stack.yml**
 
-Inside of the "redmine" directory, do the command:
+Inside of the "redmine" directory, execute the command:
 
 docker-compose -f stack.yml up
 
