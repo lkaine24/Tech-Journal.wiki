@@ -10,7 +10,9 @@ cd redmine
 
 vim stack.yml
 
-use this configuration: [[stack.yml]]
+Original source: https://hub.docker.com/_/redmine
+
+My customized file: [[stack.yml]]
 
 **Add port 8080 to firewall**
 
