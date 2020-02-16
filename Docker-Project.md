@@ -26,4 +26,8 @@ docker-compose -f stack.yml up
 
 **Access GUI**
 
-From mgmt01 I accessed this gui by using this URL: http://docker01-lucas
+From mgmt01 I accessed this gui by using this URL: http://docker01-lucas:8080
+
+default user/password: admin/admin
+
+You can now use Redmine to manage projects!!!
