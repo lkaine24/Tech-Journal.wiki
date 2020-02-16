@@ -16,7 +16,7 @@ version: '3.1'
 
         REDMINE_DB_MYSQL: db
  
-        REDMINE_DB_PASSWORD: BobTheBuilder123!
+        REDMINE_DB_PASSWORD: example
 
     db:
 
@@ -26,6 +26,6 @@ version: '3.1'
 
       environment:
 
-        MYSQL_ROOT_PASSWORD: BobTheBuilder123!
+        MYSQL_ROOT_PASSWORD: example
 
         MYSQL_DATABASE: redmine
