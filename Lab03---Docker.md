@@ -20,6 +20,8 @@ network:
 
   version: 2
 
+Then execute the command “sudo netplan apply”
+
 **Add Sudo User**
 
 This was also a bit different than in CentOS
