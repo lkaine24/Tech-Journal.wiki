@@ -42,4 +42,15 @@ We then created scripts to allow passwordless sign in through ssh. We were able 
 
 For reference, here is my script that I wrote: https://github.com/lkaine24/Tech-Journal/blob/master/SYS265/linux/centos7/secure-ssh.sh
 
+**Challenges**
 
+I didn't have any trouble doing this lab up until we had to write scripts. I don't have much experience writing scripts, so doing this helped me familiarize myself a bit more with the process. Also, I kept trying to execute the script on web01 instead of docker01, causing some confusion. I also originally created the key pair with a passphrase, but figured out how to remove it. Everything worked smoothly after that.
+
+**Items To Research**
+
+[[Git]]
+
+[[SSH]]
+
+[[RSA]]
+ 
