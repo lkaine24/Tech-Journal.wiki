@@ -2,23 +2,17 @@ In this lab, we added configurations, source files, and scripts to our repositor
 
 **Part 1: Git**
 
-To install git, execute 
-
-"sudo apt-get install git" on ubuntu
-
-"sudo yum install git" on centos
+To install git, execute "sudo apt-get install git" on ubuntu or "sudo yum install git" on centos
 
 Pull a repository "git clone https://github.com/lkaine24/Tech-Journal"
 
 Then we created a directory structure. Mine looks like ~/Tech-Journal/SYS265/docker01
 
-To create a file from text into a README, just execute
+To create a file from text into a README, execute "echo "docker01 configuration" >> README.md
 
-"echo "docker01 configuration" >> README.md
+To add files and file changes to your local repository and prepare them for commitment, execute the command "git add ." 
 
-To add files and file changes to your local repository and prepare them for commitment, execute the command
-
-"git add ." - This command adds every file and file that has changed since your last commit.
+- This command adds every file and file that has changed since your last commit.
 
 To check the status of your git commit execute the command "git status".
 
