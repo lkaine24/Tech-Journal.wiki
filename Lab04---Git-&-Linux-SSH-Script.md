@@ -24,7 +24,7 @@ To check the status of your git commit execute the command "git status".
 
 To tell git who you are, execute "git config user.email <your_email>" and "git config user.name <your_name>"
 
-To commit these changes to your GitHub repository, execute "git commit -m <message>"
+To commit these changes to your GitHub repository, execute "git commit -m "<comment>""
 
 If you want to recover a file deleted locally, execute "git checkout ."
 
