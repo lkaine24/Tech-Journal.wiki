@@ -1,6 +1,6 @@
 In this lab, we added configurations, source files, and scripts to our repository using Git. We also created a script that adds a user and allows them to login via SSH without a password.
 
-**Git and order of operations**
+**Part 1: Git**
 
 To install git, execute 
 
