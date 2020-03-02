@@ -10,12 +10,16 @@ ansible2: 10.0.5.92
 
 Then we added A and PTR records for these VMs.
 
-**Install Ansible**
+**Install Ansible on controller**
 
 sudo apt-add-repository ppa:ansible/ansible
+
 sudo apt-get update
+
 sudo apt-get install sshpass ansible -y
+
 sudo apt-get install python-pip python-setuptools -y
+
 sudo pip install wheel pywinrm pywinrm[kerberos]
 
 **Create sudo users on ansible1 and ansible2**
@@ -99,3 +103,12 @@ Unblock-File .\ansible.ps1
 .\ansible.ps1 -Verbose
 
 Create a new role called windows for the windows machine you are automating in the inventory.txt file, and add the variables for that role as well. For example, here is my inventory.txt file: https://github.com/lkaine24/Tech-Journal/blob/master/SYS265/ansible/inventory.txt
+
+**Software deployment using win_chocolatey**
+
+Create windows_software.yml file in the roles directory. Here is mine: https://github.com/lkaine24/Tech-Journal/blob/master/SYS265/ansible/windows_software.yml
+
+Execute the playbook: ansible-playbook -i inventory.txt roles/windows_software.yml --ask-pass
+
+To uninstall software, change the state in the windows_software.yml file to "absent" instead of "present"
+
