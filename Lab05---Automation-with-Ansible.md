@@ -115,5 +115,3 @@ To uninstall software, change the state in the windows_software.yml file to "abs
 **Challenges**
 
 I had a tough time installing a new role onto ansible1. Finding a role that fit the assignment criteria was difficult, but I just had to make a couple changes to the prometheus.yml file and eventually got it working correctly.
-
-**Items to Research**
