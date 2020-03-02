@@ -56,3 +56,26 @@ add "ansible1-lucas" and "ansible2-lucas" on the first and second line
 
 ansible all -m ping -i inventory.txt
 
+ansible all -a hostname -i inventory.txt
+
+ansible all -a df -i inventory.txt
+
+**Add role to ansible systems**
+
+To do this, enter the role in brackets above the entry in inventory.txt
+
+For example you would add [webmin] above ansible2-lucas for the next part of this lab.
+
+To test it, execute this command: "ansible webmin -m ping -i inventory.txt"
+
+**Using Ansible Galaxy to download scripts**
+
+ansible-galaxy install semuadmin.webmin -p roles/
+
+"semuadmin" is the author of the script, and "webmin" is the role of the script
+
+**Create playbook**
+
+in the roles directory, create a file called webmin.yml
+
+Make it look like this:
