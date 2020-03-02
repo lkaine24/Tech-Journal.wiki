@@ -74,8 +74,16 @@ ansible-galaxy install semuadmin.webmin -p roles/
 
 "semuadmin" is the author of the script, and "webmin" is the role of the script
 
-**Create playbook**
+**Create and execute playbook**
 
 in the roles directory, create a file called webmin.yml
 
-Make it look like this:
+My webmin.yml file: https://github.com/lkaine24/Tech-Journal/blob/master/SYS265/ansible/webmin.yml
+
+Execute the playbook: ansible-playbook -i inventory.txt roles/webmin.yml
+
+You should be able to access the webmin webpage by using the url: "ansible2-lucas.lucas.local:10000"
+
+We then assigned a different role to ansible2. I used prometheus for this.
+
+My prometheus.yml file: https://github.com/lkaine24/Tech-Journal/blob/master/SYS265/ansible/prometheus.yml
