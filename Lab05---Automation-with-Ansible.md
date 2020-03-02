@@ -87,3 +87,15 @@ You should be able to access the webmin webpage by using the url: "ansible2-luca
 We then assigned a different role to ansible2. I used prometheus for this.
 
 My prometheus.yml file: https://github.com/lkaine24/Tech-Journal/blob/master/SYS265/ansible/prometheus.yml
+
+**Prepare Windows Machine For Ansible**
+
+Run Powershell as admin
+
+wget https://raw.githubusercontent.com/ansible/ansible/devel/examples/scripts/ConfigureRemotingForAnsible.ps1 -outfile ansible1.ps1
+
+Unblock-File .\ansible.ps1
+
+.\ansible.ps1 -Verbose
+
+Create a new role called windows for the windows machine you are automating in the inventory.txt file, and add the variables for that role as well. For example, here is my inventory.txt file: https://github.com/lkaine24/Tech-Journal/blob/master/SYS265/ansible/inventory.txt
