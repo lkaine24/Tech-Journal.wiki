@@ -17,3 +17,10 @@ In config mode type:
 (config)#interface vlan <desired_number>
 (config-if)#description <desired_description>
 ```
+
+**How to Set Access and Trunk Ports Given a Range of Interfaces**
+In config mode type:
+```
+(config)#interface range FastEthernet 0/_x-y_
+(config-if-range)#switchport access vlan _x_
+```
