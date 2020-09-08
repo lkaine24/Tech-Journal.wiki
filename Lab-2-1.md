@@ -19,6 +19,7 @@ In config mode type:
 ```
 
 **How to Set Access and Trunk Ports Given a Range of Interfaces**
+
 In config mode type:
 ```
 (config)#interface range FastEthernet 0/x-y
