@@ -14,6 +14,6 @@ To get from admin mode to config mode, type "config" in the console while in adm
 
 In config mode type:
 ```
-interface vlan <desired_number>
-description <desired_description>
+(config)#interface vlan <desired_number>
+(config-if)#description <desired_description>
 ```
