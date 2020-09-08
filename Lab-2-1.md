@@ -1,4 +1,4 @@
-** Modes and How to traverse them **
+**Modes and How to traverse them**
 
 "Device_Name>" = User mode
 
