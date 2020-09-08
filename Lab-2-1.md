@@ -21,6 +21,6 @@ In config mode type:
 **How to Set Access and Trunk Ports Given a Range of Interfaces**
 In config mode type:
 ```
-(config)#interface range FastEthernet 0/_x-y_
-(config-if-range)#switchport access vlan _x_
+(config)#interface range FastEthernet 0/x-y
+(config-if-range)#switchport access vlan x
 ```
