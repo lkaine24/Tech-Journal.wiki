@@ -25,3 +25,12 @@ In config mode type:
 (config)#interface range FastEthernet 0/x-y
 (config-if-range)#switchport access vlan x
 ```
+
+**How to Enable Routing on Multi-Layer Switches**
+
+In config mode type:
+```
+(config)#ip routing
+(config)#interface vlan <desired_vlan_number>
+(config-if)#ip address <ip_address> <subnet_mask> (set the ip address of 10.25.100.1 for vlan 100 on a routing switch)
+```
