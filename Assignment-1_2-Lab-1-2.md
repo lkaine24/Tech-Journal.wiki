@@ -25,10 +25,15 @@ Netcraft will then print out a multitude of information about the website includ
 **Google Hacking:**
 
 intitle:
+
 inurl:
+
 intext:
+
 filetype:
+
 site:
+
 inanchor:
 
 **Troubleshooting:**
