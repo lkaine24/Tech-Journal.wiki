@@ -22,6 +22,15 @@ Then enter a URL for Netcraft to look up.
 
 Netcraft will then print out a multitude of information about the website including the technology being used.
 
+**Google Hacking:**
+
+intitle:
+inurl:
+intext:
+filetype:
+site:
+inanchor:
+
 **Troubleshooting:**
 
 I could not get theHarvester to produce a results.html file. To get further information I instead utilized exiftool. This tool extracts and displays metadata about files and can provide information such as who created the file, when it was created, and other valuable information.
