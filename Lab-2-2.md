@@ -2,7 +2,7 @@
 
 sudo nmap -Pn -sS -T5 192.168.4.240/28
 
--Pn: No ping. Every IP specified is scanned
+-Pn: No ping. Every IP specified is scanned for open ports
 
 -sS: TCP SYN scan. SYN packets are sent to ports specified. Open ports respond with SYN/ACK while closed ports respond with RST.
 
