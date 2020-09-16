@@ -4,9 +4,15 @@ sudo nmap -Pn -sS -T5 192.168.4.240/28
 
 -Pn: No ping. Every IP specified is scanned for open ports
 
--sS: TCP SYN scan. SYN packets are sent to ports specified. Open ports respond with SYN/ACK while closed ports respond with RST.
+-sS: TCP SYN scan. SYN packets are sent to ports specified. Open ports cause the host to respond with SYN/ACK while closed ports respond with RST.
 
 -T5: Insane speed
+
+**Other Useful Flags**
+
+-PA: Sends ACK packet to specified ports. If open, the host will respond with a RST packet.
+
+-PU: Sends UDP packet to specified ports. If the port is closed, the host will respond with an ICMP unreachable packet. This means the host is up.
 
 **Parameters for future reference**
 
