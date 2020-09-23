@@ -22,6 +22,8 @@ Go to multilayer switch or router cli tab
 
 Get to config interface
 
+`interface vlan <vlan number>`
+
 `ip helper-address <DHCP IP>`
 
 Press enter
