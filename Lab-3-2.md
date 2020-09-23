@@ -2,7 +2,7 @@
 
 `sudo systemctl start nessus`
 
-** Creating Policies **
+**Creating Policies**
 
 Click on Policies tab on the left side of the screen
 
@@ -16,7 +16,7 @@ If you have credentials to access the target host, go to the credentials tab and
 
 If you don't, then go to the plugins tab and disable every "Local Security Check". These will only work if you have credentials for the target host
 
-** Creating Scans **
+**Creating Scans**
 
 Click on My Scans tab on the left side of the screen
 
