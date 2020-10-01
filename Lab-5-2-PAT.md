@@ -2,7 +2,7 @@
 
 Create address pool:
 
-`ip nat pool <name of pool> <First IP> <Last IP> netmask <subnet mask>`
+`(config)#ip nat pool <name of pool> <First IP> <Last IP> netmask <subnet mask>`
 
 Create access-list:
 
