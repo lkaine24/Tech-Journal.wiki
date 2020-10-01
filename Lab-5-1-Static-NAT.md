@@ -1,13 +1,19 @@
 **Setting NAT interfaces**
 
 To set nat inside on CLI of router,
+
 `interface fastethernet <desired interface>`
+
 `ip nat inside`
+
 `exit`
 
 To set nat outside on CLI of router,
+
 `interface fastethernet <desired interface>`
+
 `ip nat outside`
+
 `exit`
 
 **Creating Static NAT rule**
