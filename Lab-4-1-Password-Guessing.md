@@ -1,10 +1,13 @@
 **CEWL syntax**
+
 `cewl -w <output file> <URL>`
 
 **RSMANGLER syntax**
+
 `rsmangler -m <minimum characters> -x <maximum characters> --file <input file> --output <output file>`
 
 **Useful RSMANGLER params**
+
 All options are on by default, specifying these params turn them off
 
 --na: add 1 - 123 to the end of the word
@@ -22,6 +25,7 @@ All options are on by default, specifying these params turn them off
 --reverse, -r: reverser the word
 
 **Medusa Syntax/notes**
+
 `sudo medusa -h <target ip> -u <username> -P <password file> -M <module>`
 
 Medusa works great for HTTP brute forces, but I found it to be very slow when attempting SSH brute force attacks.
