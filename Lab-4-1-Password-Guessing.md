@@ -32,17 +32,17 @@ Medusa works great for HTTP brute forces, but I found it to be very slow when at
 
 Useful flags:
 
--H <file containing target hostnames or IP addresses>
+-H: file containing target hostnames or IP addresses
 
--U <File containing usernames>
+-U: File containing usernames
 
--O <file to append logs to>
+-O: file to append logs to
 
--m <parameter to pass to module>
+-m: parameter to pass to module
 
--t <total number of logins to be tested concurrently>
+-t: total number of logins to be tested concurrently
 
--T <Total number of hosts to be tested concurrently>
+-T: Total number of hosts to be tested concurrently
 
 **Hydra Syntax/notes**
 sudo medusa -h 192.168.4.246 -u dpaden -P mangled.devin -M http
