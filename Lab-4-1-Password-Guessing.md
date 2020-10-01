@@ -45,5 +45,19 @@ Useful flags:
 -T: Total number of hosts to be tested concurrently
 
 **Hydra Syntax/notes**
-sudo medusa -h 192.168.4.246 -u dpaden -P mangled.devin -M http
-rsmangler -m 9 -x 12 --file devin.wl --output mangled.devin
+
+`hydra -t <number of tasks to run in parallel> -l <username> -P <Password file> <target IP> <service>`
+
+I found hydra to be more efficient than medusa when trying to brute force SSH.
+
+Other useful flags:
+
+-L: Username file
+
+-p: single password
+
+-C: colon separated "login:pass" format file
+
+-M: list of servers to be attacked in parallel (file)
+
+-o: file to output successful user and pass combos
