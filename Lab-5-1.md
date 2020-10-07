@@ -24,4 +24,10 @@ To Load Module:
 
 `use <module>`
 
-**Issues and steps to resolve them**
+Then get options info on the module with:
+
+`options` or `info`
+
+Set variables with:
+
+`set <variable> <setting>`
