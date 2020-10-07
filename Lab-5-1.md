@@ -1,8 +1,8 @@
-** How to initialize **
+**How to initialize**
 
 Type the commmand `msfconsole`
 
-** How to search **
+**How to search**
 
 Type the command:
 
@@ -18,10 +18,10 @@ Options include:
 
 -u: Use module if there is one result
 
-** Configure Modules ** 
+**Configure Modules** 
 
 To Load Module:
 
 `use <module>`
 
-** Issues and steps to resolve them **
+**Issues and steps to resolve them**
