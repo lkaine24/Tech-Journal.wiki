@@ -6,8 +6,22 @@ Type the commmand `msfconsole`
 
 Type the command:
 
-`search`
+`search [<options>] [<keywords>:<value>]`
 
-** Configure Modules **
+Options include:
+
+-h: Shows help info
+
+-o <file>: Send output to a file in csv format
+
+-S <string>: Regex pattern used to filter search results
+
+-u: Use module if there is one result
+
+** Configure Modules ** 
+
+To Load Module:
+
+`use <module>`
 
 ** Issues and steps to resolve them **
