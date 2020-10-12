@@ -1,4 +1,4 @@
-**Commands to configure PAT**
+**Commands to configure PAT with explanation**
 
 This is the command that creates the public address pool for NAT:
 
