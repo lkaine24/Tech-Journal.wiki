@@ -16,4 +16,6 @@ To show NAT translations table:
 
 `#show ip nat translations`
 
-**
+*Using Simulation Mode and protocol filters in Packet Tracer*
+
+Simulation mode is used to visualize the travel of packets throughout a network. You can see how they travel step by step so it can be a great help for troubleshooting. You can also edit the packet filter to specify which packets you want to visualize. You can further specify by ipv4 or ipv6.
