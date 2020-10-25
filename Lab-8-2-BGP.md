@@ -16,4 +16,4 @@
 
 **Advertise Networks**
 
-network <network address> mask <network mask>
+`network <network address> mask <network mask>`
