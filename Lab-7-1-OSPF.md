@@ -1,4 +1,4 @@
-*Start OSPF on router*
+**Start OSPF on router**
 
 `(config)#router ospf <instance number>`
 
@@ -6,7 +6,7 @@ For example:
 
 `(config)#router ospf 1`
 
-*Advertise directly connected networks*
+**Advertise directly connected networks**
 
 `(config-router)#network <network address> <wildcard_mask> area 0`
 
