@@ -19,8 +19,13 @@ You should see it echo shellshock. If it does, the machine is vulnerable
 - Edit /etc/apache2/apache2.conf
 
 `ScriptAlias /cgi-bin/ /usr/lib/cgi-bin/
+
 <Directory "/usr/lib/cgi-bin">
+
 Options +ExecCGI
+
 AddHandler cgi-script .cgi
+
 Options FollowSymLinks
+
 </Directory>`
