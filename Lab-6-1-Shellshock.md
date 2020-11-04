@@ -29,3 +29,23 @@ You should see it echo shellshock. If it does, the machine is vulnerable
 `Options FollowSymLinks`
 
 `</Directory>`
+
+- Create a sec335.cgi file in /usr/lib/cgi-bin
+
+`#!/bin/bash`
+
+`echo "Content-type: text/plain"`
+
+`echo`
+
+`echo "The Time is:"`
+
+`date`
+
+- Restart Apache
+
+`/etc/init.d/apache2 restart`
+
+- Use curl to test access to the server
+
+`curl -v http://your-ip/cgi-bin/sec335.cgi`
