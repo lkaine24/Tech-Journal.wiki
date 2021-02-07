@@ -1,5 +1,38 @@
 **Useful Vyos Commands**
 
-Change hostname:
+Change hostname: `set system host-name <hostname>`
 
-`set system host-name <hostname>`
+View interfaces: `show interfaces`
+
+Remove DHCP config: `delete interfaces ethernet <interface_name> address dhcp`
+
+Set static ip: `se interfaces ethernet <interface_name> address <ip/cidr>`
+
+Set description on interface: `set interfaces ethernet <interface_name> description <description>`
+
+Set static route: `set protocols static route 0.0.0.0/0 next-hop <next-hop>`
+
+Set name server: `set system name-server <ip of name server>`
+
+Configure fw for NAT:
+
+`set nat source rule 10 description <NAT FROM DMZ to WAN>`
+
+`set nat source rule 10 outbound-interface eth0`
+
+`set nat source rule 10 source address <netid/cidr>`
+
+`set nat source rule 10 translation address masquerade`
+
+View nat config:
+
+`show nat source rule 10`
+
+Configure fw for DNS forwarding:
+
+`set service dns forwarding listen-address <ip>` (in my case this was listening on the DMZ interface)
+
+`set service dns forwarding allow-from <netid/cidr>` (in my case this was allowing from DMZ IP range)
+
+
+
