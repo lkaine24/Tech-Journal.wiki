@@ -34,5 +34,14 @@ Configure fw for DNS forwarding:
 
 `set service dns forwarding allow-from <netid/cidr>` (in my case this was allowing from DMZ IP range)
 
+**How to set static route on rw**
 
+Edit the wired connection
 
+Go to the IPv4 settings tab
+
+Click on routes
+
+Address will be net id of dmz, netmask in my case was /29, gateway is firewall wan interface
+
+**Configure rsyslog services on logging server**
