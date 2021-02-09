@@ -16,6 +16,6 @@ string="/var/log/remote-syslog/%HOSTNAME%/%$YEAR%.%$MONTH%.%$DAY%.%PROGRAMNAME%.
 
 ruleset(name="RemoteDevice"){
 
-    action(type="omfile" dynaFile="DynFile")
+   action(type="omfile" dynaFile="DynFile")
 
 }
