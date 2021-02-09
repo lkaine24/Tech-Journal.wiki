@@ -14,6 +14,7 @@ Create new file on logging server called /etc/rsyslog.d/03-sec350.conf
 `)`
 
 `ruleset(name="RemoteDevice"){`
+
 	`action(type="omfile" dynaFile="DynFile")`
 
 `}`
