@@ -10,7 +10,7 @@ Create new file on logging server called /etc/rsyslog.d/03-sec350.conf
 
 `template(name="DynFile" type="string"`
 
-	`string="/var/log/remote-syslog/%HOSTNAME%/%$YEAR%.%$MONTH%.%$DAY%.%PROGRAMNAME%.log"`
+	string="/var/log/remote-syslog/%HOSTNAME%/%$YEAR%.%$MONTH%.%$DAY%.%PROGRAMNAME%.log"
 `)`
 
 `ruleset(name="RemoteDevice"){`
