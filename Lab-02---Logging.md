@@ -10,7 +10,7 @@ input(type="imudp" port="514" ruleset="RemoteDevice")
 
 template(name="DynFile" type="string"
 
-	string="/var/log/remote-syslog/%HOSTNAME%/%$YEAR%.%$MONTH%.%$DAY%.%PROGRAMNAME%.log"
+string="/var/log/remote-syslog/%HOSTNAME%/%$YEAR%.%$MONTH%.%$DAY%.%PROGRAMNAME%.log"
 
 )
 
