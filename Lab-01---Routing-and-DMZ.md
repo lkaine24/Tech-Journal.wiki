@@ -45,3 +45,19 @@ Click on routes
 Address will be net id of dmz, netmask in my case was /29, gateway is firewall wan interface
 
 **Configure rsyslog services on logging server**
+
+Allow UDP and TCP 514 through the firewall
+
+Edit the /etc/rsyslog.conf file and uncomment lines under UDP and TCP syslog reception
+
+**Configure rsyslog client on web server (or any other server)**
+
+create file /etc/rsyslog.d/sec350.conf
+
+Add line `user.notice @log_server_ip`
+
+Restart rsyslog
+
+Test that rsyslog is working by running `logger -t test TESTFROMWEB`
+
+Then run `sudo tail /var/log/messages` on log01
