@@ -15,5 +15,4 @@ template(name="DynFile" type="string"
 
 ruleset(name="RemoteDevice"){
 	action(type="omfile" dynaFile="DynFile")
-
 }`
