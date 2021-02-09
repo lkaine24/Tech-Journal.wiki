@@ -10,4 +10,4 @@ Create key pair on sec350.cyber.local: `ssh-keygen -t rsa -C "<description>"`
 
 SCP public key to firewall
 
-Load public SSH key: `loadkey <username> <pubkeyfile>`
+Load public SSH key into VyOS: `loadkey <username> <pubkeyfile>`
