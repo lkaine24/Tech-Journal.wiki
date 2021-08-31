@@ -1,3 +1,7 @@
-* [[vyos1 and vyos2]]
-* [[web01]]
-* [[Reflection]]
+* [vyos1](https://github.com/lkaine24/Tech-Journal/blob/master/docs/SEC440/inventory/vyos1.md)
+
+* [vyos2](https://github.com/lkaine24/Tech-Journal/blob/master/docs/SEC440/inventory/vyos2.md)
+
+* [web01](https://github.com/lkaine24/Tech-Journal/blob/master/docs/SEC440/inventory/web01.md)
+
+* [Reflection](https://github.com/lkaine24/Tech-Journal/blob/master/docs/SEC440/reflections/project1.md)
