@@ -1,5 +1,3 @@
-# Project 1 - Network Redundancy
-
 ## Host Configurations
 * [vyos1](https://github.com/lkaine24/Tech-Journal/blob/master/docs/SEC440/inventory/vyos1.md)
 
