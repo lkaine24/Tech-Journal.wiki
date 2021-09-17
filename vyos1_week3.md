@@ -1,4 +1,4 @@
-# Vyos Week 3 Configuration Changes
+# Vyos1 Week 3 Configuration Changes
 
 ## Addition of OPT interface
 
@@ -37,3 +37,5 @@ set service dns forwarding allow-from '10.0.6.0/24'
 
 `set nat destination rule 10 translation address '10.0.6.10'`
 
+## Configuration File
+[vyos1.week3.txt](https://github.com/lkaine24/Tech-Journal/blob/master/docs/SEC440/week3/vyos1.week3.txt)
