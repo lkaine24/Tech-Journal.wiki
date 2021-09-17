@@ -1,13 +1,11 @@
 ## Host Configurations
 
-* vyos1
+[[vyos1_week3]]
 
-* vyos2
+[[vyos2_week3]]
 
-* ha1
+[[ha1]]
 
-* ha2
-
-* nginx on ha1&ha2
+[[ha2]]
 
 ## Reflection
