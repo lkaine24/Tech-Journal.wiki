@@ -74,4 +74,5 @@ sudo systemctl enable keepalived
 
 ## Configuration Files
 [keepalived-ha1.conf](https://github.com/lkaine24/Tech-Journal/blob/master/docs/SEC440/week3/keepalived-ha1.conf)
+
 [nginx-load-balancer.conf](https://github.com/lkaine24/Tech-Journal/blob/master/docs/SEC440/week3/nginx-load-balancer.conf)
