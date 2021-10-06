@@ -45,7 +45,7 @@ vrrp_script check_nginx {
 }
 
 vrrp_instance VI_01 {
-  state MASTER
+  state BACKUP
   interface ens160
   virtual_router_id 150
   priority 100
