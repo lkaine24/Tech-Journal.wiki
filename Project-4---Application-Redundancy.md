@@ -126,7 +126,3 @@ define( 'DB_HOST', 'virtual_ip_of_databases_here' );
 `setsebool -P httpd_can_network_connect_db 1`
 
 `systemctl restart httpd`
-
-## MySQL Configurations
-
-## Wordpress Configurations
