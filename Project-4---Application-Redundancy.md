@@ -65,7 +65,7 @@ You should see your member ID, your member host, and the member_state should be 
 
 ## Wordpress Installation Steps
 
-#### 1.) Install Wordpress
+#### 1.) Install Wordpress on 2 CentOS machines
 
 `wget https://wordpress.org/latest.tar.gz`
 
@@ -74,6 +74,40 @@ You should see your member ID, your member host, and the member_state should be 
 #### 2.) Navigate to the Wordpress directory and create a backup of the sample config
 
 `cp wp-config-sample.php wp-config.php`
+
+#### 3.) Copy wordpress directory to web root and change permissions so apache can read/write to them
+
+`cp -r wordpress/* /var/www/html`
+
+`chown -R apache /var/www`
+
+`chgrp -R apache /var/www`
+
+`sudo chmod 2775 /var/www`
+
+`find /var/www -type d -exec sudo chmod 2775 {} \;`
+
+`find /var/www -type f -exec sudo chmod 0664 {} \;`
+
+#### 4.) Change httpd configuration at /etc/httpd/conf/httpd.conf to allow /var/www/html overrides.
+
+Find the configuration for /var/www/html in the conf file, and change the following:
+
+`AllowOverride None` -> `AllowOverride All`
+
+#### 5.) Update PHP repo and install Wordpress dependencies
+
+`sudo yum install epel-release yum-utils`
+
+`sudo yum install http://rpms.remirepo.net/enterprise/remi-release-7.rpm`
+
+`yum-config-manager --enable remi-php73`
+
+`yum install php php-common php-opcache php-mcrypt php-cli php-gd php-curl php-mysqlnd`
+
+Ensure php is the correct version with `php -v`
+
+#### 6.) Edit the following settings 
 
 ```
 // ** MySQL settings - You can get this info from your web host ** //
@@ -84,10 +118,14 @@ define( 'DB_USER', 'username_here' );
 /** MySQL database password */
 define( 'DB_PASSWORD', 'password_here' );
 /** MySQL hostname */
-define( 'DB_HOST', 'localhost' );
+define( 'DB_HOST', 'virtual_ip_of_databases_here' );
 ```
 
-#### 2.)
+#### 7.) Enable http communication with mysql via selinux and restart apache
+
+`setsebool -P httpd_can_network_connect_db 1`
+
+`systemctl restart httpd`
 
 ## MySQL Configurations
 
