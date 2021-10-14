@@ -4,19 +4,19 @@ Three Ubuntu 20.04 servers. MySQL will be installed on each of these machines.
 
 ## MySQL Installation Steps
 
-#### Install MySQL on each server
+#### 1.) Install MySQL on each server
 
 `sudo apt install mysql-server`
 
-#### Set root password and change default security settings on each server
+#### 2.) Set root password and change default security settings on each server
 
 `sudo mysql_secure_installation`
 
-#### Login to your first server and generate a UUID. MAKE SURE TO ONLY DO THIS ONCE
+#### 3.) Login to your first server and generate a UUID. MAKE SURE TO ONLY DO THIS ONCE
 
 `mysql> SELECT UUID();`
 
-#### Append the following to /etc/mysql/my.cnf
+#### 4.) Append the following to /etc/mysql/my.cnf
 
 ```
 [mysqld]
@@ -37,9 +37,7 @@ loose-group_replication_bootstrap_group=OFF
 report_host=<server_1_IP>
 ```
 
-`sudo service mysql restart`
-
-`sudo mysql -u root -p`
+#### 5.) Restart mysql, login as root, and execute the following commands
 
 ```
 mysql> SET SQL_LOG_BIN=0;
@@ -53,7 +51,15 @@ mysql> START GROUP_REPLICATION;
 mysql> SET GLOBAL group_replication_bootstrap_group=OFF;
 ```
 
+#### 6.) Ensure that server 1 joined the replication group successfully
 
+`mysql> SELECT MEMBER_ID, MEMBER_HOST, MEMBER_STATE FROM performance_schema.replication_group_members;`
+
+You should see your member ID, your member host, and the member_state should be online
+
+#### 7.) Repeat steps 4-6 on server1 and server2
+
+#### 8.) Create a database and ensure that it successfully replicates
 
 ## Wordpress Installation Steps
 
