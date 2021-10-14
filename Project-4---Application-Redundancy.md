@@ -65,6 +65,30 @@ You should see your member ID, your member host, and the member_state should be 
 
 ## Wordpress Installation Steps
 
+#### 1.) Install Wordpress
+
+`wget https://wordpress.org/latest.tar.gz`
+
+`tar -xzf latest.tar.gz`
+
+#### 2.) Navigate to the Wordpress directory and create a backup of the sample config
+
+`cp wp-config-sample.php wp-config.php`
+
+```
+// ** MySQL settings - You can get this info from your web host ** //
+/** The name of the database for WordPress */
+define( 'DB_NAME', 'database_name_here' );
+/** MySQL database username */
+define( 'DB_USER', 'username_here' );
+/** MySQL database password */
+define( 'DB_PASSWORD', 'password_here' );
+/** MySQL hostname */
+define( 'DB_HOST', 'localhost' );
+```
+
+#### 2.)
+
 ## MySQL Configurations
 
 ## Wordpress Configurations
