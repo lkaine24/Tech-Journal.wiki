@@ -1,8 +1,8 @@
 ### 1.)
 
-**Problem 1:** HTTP traffic  is not encrypted to either web machine
+**Problem 1:** All traffic is allowed through my VyOS firewalls.
 
-**Solution 1:** Create a Certificate Authority. Then use this CA to self sign certificates on each web machine. Finally point httpd’s configuration to the certificates and public/private keys to enable encryption.
+**Solution 1:** Create firewall zones including LAN-to-WAN, WAN-to-LAN, OPT-to-WAN, WAN-to-OPT, OPT-to-LAN, and LAN-to-OPT. In each zone, make sure that by default traffic is dropped. Then create firewall rules only allowing essential traffic between each zone.
 
 ### 2.)
 
