@@ -59,7 +59,7 @@ mysql> SET GLOBAL group_replication_bootstrap_group=OFF;
 
 You should see your member ID, your member host, and the member_state should be online
 
-#### 7.) Repeat steps 4-6 on server1 and server2
+#### 7.) Repeat steps 4-6 on server2 and server3
 
 #### 8.) Create a database and ensure that it successfully replicates
 
