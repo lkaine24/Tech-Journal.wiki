@@ -47,11 +47,11 @@ ip link set wg0 up
 
 On AWS:
 
-wg set wg0 peer <ubuntu_lan_public_key> allowed-ips 10.0.101.2/32 endpoint <ubuntu_lan_ip_address>:51900
+wg set wg0 peer <ubuntu_lan_public_key> allowed-ips 10.0.101.2/32 endpoint `ubuntu_lan_ip_address`:51900
 
 On Ubuntu LAN:
 
-wg set wg0 peer <aws_public_key> allowed-ips 10.0.101.2/32 endpoint <aws_public_dns>:51900
+wg set wg0 peer <aws_public_key> allowed-ips 10.0.101.2/32 endpoint `aws_public_dns`:51900
 
 ### Security Group
 
@@ -63,9 +63,9 @@ wg showconf wg0 | tee /etc/wireguard/wg0.conf
 
 ### Add the following configurations for NAT forwarding
 
-PostUp = iptables -A FORWARD -i %i -j ACCEPT; iptables -A FORWARD -o %i -j ACCEPT; iptables -t nat -A POSTROUTING -o <interface> -j MASQUERADE
+PostUp = iptables -A FORWARD -i %i -j ACCEPT; iptables -A FORWARD -o %i -j ACCEPT; iptables -t nat -A POSTROUTING -o `interface` -j MASQUERADE
 
-PostDown = iptables -D FORWARD -i %i -j ACCEPT; iptables -D FORWARD -o %i -j ACCEPT; iptables -t nat -D POSTROUTING -o <interface> -j MASQUERADE
+PostDown = iptables -D FORWARD -i %i -j ACCEPT; iptables -D FORWARD -o %i -j ACCEPT; iptables -t nat -D POSTROUTING -o `interface` -j MASQUERADE
 
 ### Restart wg0 interface
 
