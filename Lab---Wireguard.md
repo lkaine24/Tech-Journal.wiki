@@ -1,0 +1,77 @@
+### Prerequisites
+
+- AWS Instance
+
+- Ubuntu machine on a private subnet
+
+- Webserver on the same private subnet
+
+### Install Wireguard
+
+On Ubuntu: 
+
+sudo apt-get update
+
+sudo apt-get install wireguard
+
+On Centos: 
+
+sudo yum install wireguard
+
+### Create keys on both machines in /etc/wireguard
+
+umask 077; wg genkey | tee privatekey | wg pubkey > publickey
+
+### Configure Wireguard
+
+On AWS:
+
+```
+ip link add wg0 type wireguard
+ip addr add 10.0.101.1/24 dev wg0
+wg set wg0 private-key privatekey
+wg set wg0 listen-port 51900
+ip link set wg0 up
+```
+
+On Ubuntu LAN:
+```
+ip link add wg0 type wireguard
+ip addr add 10.0.101.2/24 dev wg0
+wg set wg0 private-key privatekey
+wg set wg0 listen-port 51900
+ip link set wg0 up
+```
+
+### Configure peers
+
+On AWS:
+
+wg set wg0 peer <ubuntu_lan_public_key> allowed-ips 10.0.101.2/32 endpoint <ubuntu_lan_ip_address>:51900
+
+On Ubuntu LAN:
+
+wg set wg0 peer <aws_public_key> allowed-ips 10.0.101.2/32 endpoint <aws_public_dns>:51900
+
+### Security Group
+
+Edit security group on AWS to allow udp 51900
+
+### Save configurations on both machines
+
+wg showconf wg0 | tee /etc/wireguard/wg0.conf
+
+### Add the following configurations for NAT forwarding
+
+PostUp = iptables -A FORWARD -i %i -j ACCEPT; iptables -A FORWARD -o %i -j ACCEPT; iptables -t nat -A POSTROUTING -o <interface> -j MASQUERADE
+
+PostDown = iptables -D FORWARD -i %i -j ACCEPT; iptables -D FORWARD -o %i -j ACCEPT; iptables -t nat -D POSTROUTING -o <interface> -j MASQUERADE
+
+### Restart wg0 interface
+
+wg-quick down wg0
+
+wg-quick up wg0
+
+### Final configs
+
