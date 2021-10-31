@@ -75,3 +75,8 @@ wg-quick up wg0
 
 ### Final configs
 
+
+### Reflection
+
+For some reason, the AWS instance really wanted to route traffic to 10.0.6.0/24 through the eth0 interface instead of the wg0 interface. This took a lot of troubleshooting, and eventually I was able to fix this issue by deleting the problematic static route using `ip route`
+
