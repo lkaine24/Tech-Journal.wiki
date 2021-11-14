@@ -16,6 +16,10 @@ Use the [following](https://github.com/lkaine24/Tech-Journal/blob/master/docs/SE
 
 Create a creds.json file that holds the client id, client secret, authorization base url, and token URL
 
+### Reflection
+
+This lab wasn't too bad, and I did not run into too many issues. One that I did run into included a weird issue with json. I was getting an error saying that there was no attribute "loads" for strings. So to fix this I installed the "simplejson" module for python and imported json from that. The second issue I ran into was related to when I ported my application to the cloud. At first, it was redirecting me to 127.0.0.1 after granting my account access to the app. I quickly realized that I never changed my homepage and callback URL's in my github oauth app. After changing these my problem was solved.
+
 ### Install dependencies and create python virtual environment for your app
 
 `sudo apt update`
