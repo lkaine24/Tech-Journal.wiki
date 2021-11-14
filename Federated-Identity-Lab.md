@@ -46,3 +46,5 @@ Flask-Login==0.4.1
 ```
 
 Install with `pip3 install -r requirements.txt`
+
+Run the app with `python3 app.py` 
