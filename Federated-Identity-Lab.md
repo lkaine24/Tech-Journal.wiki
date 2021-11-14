@@ -10,4 +10,6 @@ If you want to access the application from anywhere on the internet, you must ch
 
 Generate a client secret and copy the string somewhere. It will go in a configuration file.
 
-### Create the actual application in python like the [following](https://github.com/lkaine24/Tech-Journal/blob/master/docs/SEC440/oauth-lab/source/app.py)
+### Create the actual application in python
+
+Use the [following](https://github.com/lkaine24/Tech-Journal/blob/master/docs/SEC440/oauth-lab/source/app.py) as an example
