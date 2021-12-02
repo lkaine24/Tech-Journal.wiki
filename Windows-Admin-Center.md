@@ -40,4 +40,14 @@ Click on it and then click on "Advanced settings"
 
 Right click on "Inbound Rules" and create a new rule. On the "Rule Type" step, under Predefined choose "Windows Remote Management." Select next and make sure that the action is "allow"
 
+### Enable RDP
 
+Go to Control Panel -> System and Security - System
+
+Click on the Remote tab
+
+In the Remote Desktop section, check the box for "Allow remote connections to this computer"
+
+### WAC Implications
+
+WAC is much more convenient than traditional remote administration, as you have all of your machines in one consolidated area to manage. You can quickly bounce between managing machines via the Powershell tool provided in WAC. There are also many other tools that make administration much faster and simpler. However, this doesn't mean that the service is more secure. All a user needs is one set of credentials to access WAC, and then they can view and manage every machine that you have connected to the service if the admin has checked the "use these credentials to connect to every machine" option. While the service is more convenient, it is not more secure.
