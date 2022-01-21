@@ -1,0 +1,1 @@
+First, launch the Java application by clicking on remote-control -> console redirection
