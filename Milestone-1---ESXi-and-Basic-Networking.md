@@ -2,6 +2,8 @@
 
 First, launch the Java application by clicking on remote-control -> console redirection
 
+![console_redirection](https://user-images.githubusercontent.com/54637271/150691475-4258061e-349a-4d24-8c39-0d58d8b4f285.JPG)
+
 Then, get to the virtual storage page by clicking on Virtual Media
 
 On this page, select "ISO File" in the drop-down for the logical drive type **MAKE SURE TO PLUG IN**
