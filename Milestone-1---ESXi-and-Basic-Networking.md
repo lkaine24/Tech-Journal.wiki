@@ -89,3 +89,9 @@ Gateway: 10.0.17.2
 DNS: 1.1.1.1
 
 Finish pfsense's configuration by going to http://10.0.17.2
+
+## Reflection
+
+Overall the hardest part of this lab was getting ESXI to install on the bare-metal supermicro. This is something that I haven't done in the past, so it definitely took up the majority of my time that I spent on this lab. At first I was trying to install it via the ipmi browser, but this was clunky and hard to navigate through. Launching the Java application, I found that it was much easier to use than the ipmi browser. It was simple to look at the virtual storage and quickly attach the ISO I needed.
+
+One problem that I ran into soon after this was when I was attaching the ESXI ISO to supermicro. At first I forgot to "Plug in" the ISO before I rebooted, and I ran into a blank command line. I now know to always press that button before I try and boot ESXI for the first time.
