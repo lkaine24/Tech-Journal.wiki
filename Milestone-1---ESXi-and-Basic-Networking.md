@@ -26,6 +26,6 @@ Change hostname to super\<your_number\>
 
 Change Custom DNS Suffix to cyber.local
 
-
+You can now access the esxi web GUI by navigating to https://super\<your_number\>.cyber.local
 
 
