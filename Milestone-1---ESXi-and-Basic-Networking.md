@@ -1,4 +1,4 @@
-### Install ESXI
+## Install ESXI
 
 First, launch the Java application by clicking on remote-control -> console redirection
 
@@ -10,7 +10,7 @@ Reboot the machine and get to bios with f11. Pick the UEFI Virtual CDROM, then b
 
 Install ESXI on the smallest drive you currently have attached. When it is finished, unplug the ISO and reboot the box
 
-### Configure Management Network
+## Configure Management Network
 
 Change IPv4 to static instead of dynamic
 
