@@ -28,4 +28,64 @@ Change Custom DNS Suffix to cyber.local
 
 You can now access the esxi web GUI by navigating to https://super<your_number>.cyber.local
 
+## Configuring Datastores
 
+Login to your ESXI Web GUI
+
+Click on the "Storage" tab on the left hand side
+
+Then click "New datastore"
+
+Name it "datastore2-super<your_number>"
+
+Choose VMFS6
+
+Open the "Datastore browser" and create a new folder called "isos" within it
+
+Within this directory, upload both a xubuntu iso and a pfsense iso
+
+## Networking and VSwitches
+
+Create a new internal switch named 350-internal
+
+Add a port group and attach it to the sec350-internal switch you just created by selecting it in the "Virtual switch" dropdown
+
+## Pfsense hardware configuration
+
+Give it the following hardware specs:
+
+2GB RAM
+
+2 Network Cards (One on VM network other on sec350-internal)
+
+Leave the rest as default
+
+Make sure it's thin provisioned!
+
+## Pfsense networking
+
+Set WAN to IP provided in network sheet /24
+
+Set LAN to 10.0.17.2/24
+
+## mgmt hardware configuration
+
+Give it the following hardware specs:
+
+5GB of ram
+
+2 CPU
+
+30 GB Thin Disk provisioned
+
+On VMNetwork for now
+
+## mgmt networking
+
+IP: 10.0.17.100/24
+
+Gateway: 10.0.17.2
+
+DNS: 1.1.1.1
+
+Finish pfsense's configuration by going to http://10.0.17.2
