@@ -22,7 +22,7 @@ Change IPv4 address to whatever address was assigned on the network sheet. In my
 
 Change Primary DNS to 192.168.4.4 and Secondary to 192.168.4.5
 
-Change hostname to super\<your_number\>
+Change hostname to super<your_number>
 
 Change Custom DNS Suffix to cyber.local
 
