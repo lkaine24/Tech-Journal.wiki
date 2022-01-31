@@ -130,8 +130,9 @@ Add a member from lucas.local, and add "domain admins" to it
 
 To make sure it worked, log in as a domain admin
 
+## Reflection
 
-
+In this lab, I learned how to install vcenter create a datacenter, add a host to a datacenter, license hosts, and integrate vsphere with active directory. I didn't have any particular trouble with this lab, it was just a lot of waiting around. 
 
 
 
