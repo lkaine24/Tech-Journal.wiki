@@ -66,5 +66,16 @@ Make sure they have PTR records created as well.
 
 ## Vcenter
 
+Very important!!! -- Before moving forward change MGMT's DNS server to 10.0.17.4. This is required for the vcenter installation to succeed.
 
+Edit MGMT's VM settings so that the CDROM points to the vcenter ISO you grabbed earlier. Make sure to connect it.
 
+Mount the ISO with the following command: `sudo mount /dev/cdrom /mnt`
+
+Navigate to the installer's directory with the following command: `cd /media/useraccounthere/VMware VCSA/vcsa-ui-installer/lin64`
+
+Run the installer script: `./installer`
+
+You will see something like this
+
+![image](https://user-images.githubusercontent.com/54637271/151853945-6009ac9a-86d2-4cbe-96f4-eb1a664ac986.png)
