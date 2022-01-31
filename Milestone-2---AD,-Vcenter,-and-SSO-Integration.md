@@ -79,3 +79,60 @@ Run the installer script: `./installer`
 You will see something like this
 
 ![image](https://user-images.githubusercontent.com/54637271/151853945-6009ac9a-86d2-4cbe-96f4-eb1a664ac986.png)
+
+Navigate through the installer and give it the following settings
+
+![image](https://user-images.githubusercontent.com/54637271/151888519-905d36c1-b31d-4ab9-9125-f06868abb1bc.png)
+
+Once that's done, continue to the 2nd stage and give it the following settings
+
+![image](https://user-images.githubusercontent.com/54637271/151888587-723b3edb-0b9c-4080-b785-c8cdd90821ee.png)
+
+Go to https://vcenter.yourname.local:5480 to access the management console
+
+On the left-hand side, click updates. Choose the most recent update and click "stage and install"
+
+Log back into vsphere
+
+Right click on vcenter.yourname.local and click "new datacenter". Call it "SYS350"
+
+Right click on your new datacenter and add a new host with the following settings:
+
+![image](https://user-images.githubusercontent.com/54637271/151889128-2bd8edd3-2d0c-4364-88ba-1a910452ad0e.png)
+
+Go to Vsphere's menu and click on Licenses. Then click add. Add a license for center first.
+
+Then click on the assets tab and assign a license for vcenter
+
+Do the same for vsphere
+
+## Integrating Active Directory
+
+Go to the menu of vsphere and click "administration"
+
+Click on Configuration under Single SIgn On, then Active Directory Domain. Click "Join AD"
+
+Enter your AD's info
+
+Reboot vcenter
+
+Go back to the administration menu and click "configuration"
+
+Click "Identity provider" and add an identity source as Active Directory
+
+Set it as the default identity source
+
+Click on Users and Groups
+
+Click Groups, then Administrators
+
+Add a member from lucas.local, and add "domain admins" to it
+
+To make sure it worked, log in as a domain admin
+
+
+
+
+
+
+
