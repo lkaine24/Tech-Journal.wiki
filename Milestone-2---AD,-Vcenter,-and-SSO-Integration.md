@@ -62,5 +62,9 @@ Create DNS records for the following machines:
 
 ![image](https://user-images.githubusercontent.com/54637271/151853140-1fd5ca42-88c8-4ac4-8452-e217666a94d0.png)
 
+Make sure they have PTR records created as well.
+
+## Vcenter
+
 
 
