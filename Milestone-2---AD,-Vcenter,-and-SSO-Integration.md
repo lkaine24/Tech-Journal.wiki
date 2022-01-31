@@ -1,8 +1,14 @@
 ## Adding VCSA and Server 2019 ISO's to datastore 2
 
-SSH into super*
+SSH into super: `ssh root@super6.cyber.local`
+
+Navigate to datastore 2: `cd /vmfs/datastore2-super6`
 
 Use wget to grab the Windows server ISO and the VMware ISO
+
+`wget http://192.168.3.110/VMware-VCSA-all-7.0.0-15952498.iso`
+
+`wget http://192.168.3.110/SW_DVD9_Win_Server_STD_CORE_2019_1900.4_64Bit_English_DC_STD_MLF_X22-29333.ISO`
 
 Ensure that they have uploaded successfully by checking the datastore browser
 
@@ -11,6 +17,13 @@ Ensure that they have uploaded successfully by checking the datastore browser
 ## Configure Windows Server
 
 Register the VM on the VMNetwork
+
+Give it the following specs:
+
+* Name: ad350-yournamehere
+* OS: Windows Server 2016
+* CDROM: Windows server ISO you downloaded earlier
+* Specs: 2 CPU, 4 GB RAM, 40 GB thin provisioned
 
 Fully update the system by going to settings -> updates -> check for updates. Reboot if necessary
 
