@@ -21,3 +21,7 @@ Edit the 350-internal vswitch to have the following settings:
 ![image](https://user-images.githubusercontent.com/54637271/151999460-613f3d2e-0e0f-404d-a100-1c7d10ddb0c7.png)
 
 Power on each nested node
+
+Add host to SYS350. Nested1, 2, and 3's config should look similar to the screenshot below
+
+![image](https://user-images.githubusercontent.com/54637271/152001855-88929c60-a79e-4dd3-9850-bd293314e305.png)
