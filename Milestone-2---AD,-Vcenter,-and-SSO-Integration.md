@@ -108,6 +108,16 @@ Do the same for vsphere
 
 ## Integrating Active Directory
 
+Ensure that AD's time is synchronized with pool.ntp.org
+
+`w32tm /query /source`
+
+If the output isn't pool.ntp.org, run the following command:
+
+`w32tm.exe /config /manualpeerlist: pool.ntp.org /syncfromflags:manual /update`
+
+Then update with `w32tm /config /update`
+
 Go to the menu of vsphere and click "administration"
 
 Click on Configuration under Single SIgn On, then Active Directory Domain. Click "Join AD"
