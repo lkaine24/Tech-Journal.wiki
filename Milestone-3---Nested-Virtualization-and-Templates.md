@@ -57,3 +57,6 @@ Now right click on the OVA and choose "deploy from template"
 
 Do the same thing again but with a CentOS ISO
 
+## Reflection
+
+In this lab I learned about nested virtualization and OVA templating. This lab was similar to the last one in that it was just a bit tedious and not overwhelmingly difficult. At first, I deployed some VM's straight from the OVA without creating a specification first. This could create problems for me in the future if I kept it that way, as every cloned VM would be configured with the same IP address. I made sure to create those specifications afterwards so that I wouldn't run into that problem down the road.
