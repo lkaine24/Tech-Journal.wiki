@@ -1,0 +1,15 @@
+## Add DNS records
+
+Create DNS records for:
+
+* nested1: 10.0.17.20
+* nested2: 10.0.17.30
+* nested3: 10.0.17.40
+
+## Deploy OVF Template
+
+Go to http://192.168.3.110/ova/ and download the ESXI ova.
+
+In Vcenter, deploy the OVF Template with the following settings:
+
+![image](https://user-images.githubusercontent.com/54637271/151997746-c5c8b8d5-692c-4035-94a9-e5db83f34ce0.png)
