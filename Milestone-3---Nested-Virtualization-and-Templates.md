@@ -25,3 +25,8 @@ Power on each nested node
 Add host to SYS350. Nested1, 2, and 3's config should look similar to the screenshot below
 
 ![image](https://user-images.githubusercontent.com/54637271/152001855-88929c60-a79e-4dd3-9850-bd293314e305.png)
+
+## Creating an OVA
+
+Upload an Ubuntu VM to datastore2
+
