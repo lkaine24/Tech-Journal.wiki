@@ -15,3 +15,9 @@ In Vcenter, deploy the OVF Template with the following settings:
 ![image](https://user-images.githubusercontent.com/54637271/151997746-c5c8b8d5-692c-4035-94a9-e5db83f34ce0.png)
 
 Deploy the OVA 2 more times using IP's for nested2 and nested3
+
+Edit the 350-internal vswitch to have the following settings:
+
+![image](https://user-images.githubusercontent.com/54637271/151999460-613f3d2e-0e0f-404d-a100-1c7d10ddb0c7.png)
+
+Power on each nested node
