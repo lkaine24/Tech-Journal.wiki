@@ -13,3 +13,5 @@ Go to http://192.168.3.110/ova/ and download the ESXI ova.
 In Vcenter, deploy the OVF Template with the following settings:
 
 ![image](https://user-images.githubusercontent.com/54637271/151997746-c5c8b8d5-692c-4035-94a9-e5db83f34ce0.png)
+
+Deploy the OVA 2 more times using IP's for nested2 and nested3
