@@ -43,4 +43,4 @@ Install open-vm-tools and perl. Then power down and point CDrom to the host devi
 Take a snapshot
 
 Convert the VM into an OVA by navigating here:
-![image](https://user-images.githubusercontent.com/54637271/152010087-076b1155-e5e4-456c-9d6c-beeda1d1591e.png)
+![image](https://user-images.githubusercontent.com/54637271/152010459-c3f13915-6844-400c-a8c1-6b2d39410ce6.png)
