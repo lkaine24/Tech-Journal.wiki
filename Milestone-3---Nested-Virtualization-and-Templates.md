@@ -30,3 +30,15 @@ Add host to SYS350. Nested1, 2, and 3's config should look similar to the screen
 
 Upload an Ubuntu VM to datastore2
 
+Create a new VM on vsphere, choose the ubuntu iso as CDROM
+
+sec350-internal network
+
+The rest are defaults
+
+Run through the Ubuntu installation
+
+Install open-vm-tools and perl. Then power down and point CDrom to the host device
+
+Take a snapshot
+
