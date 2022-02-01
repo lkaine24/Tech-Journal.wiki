@@ -28,6 +28,10 @@ Add host to SYS350. Nested1, 2, and 3's config should look similar to the screen
 
 ## Creating an OVA
 
+Create a specification for both ubuntu and centos VM's, by going to Policies and Profiles -> VM Customization Specifications
+
+![image](https://user-images.githubusercontent.com/54637271/152016175-e4c642e3-aa4d-4e75-a221-e125fb2579a4.png)
+
 Upload an Ubuntu VM to datastore2
 
 Create a new VM on vsphere, choose the ubuntu iso as CDROM
@@ -44,3 +48,12 @@ Take a snapshot
 
 Convert the VM into an OVA by navigating here:
 ![image](https://user-images.githubusercontent.com/54637271/152010459-c3f13915-6844-400c-a8c1-6b2d39410ce6.png)
+
+Go to the second tab in vsphere and edit your new OVA
+
+Now right click on the OVA and choose "deploy from template"
+
+![image](https://user-images.githubusercontent.com/54637271/152011759-4e18d9dc-e3d8-42f4-a6d4-8ed1942d064a.png)
+
+Do the same thing again but with a CentOS ISO
+
