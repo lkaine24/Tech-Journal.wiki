@@ -40,5 +40,13 @@ Main acts as a menu and performs different operations depending on what the user
 ## Step 4.2: Get info regarding all VM hosts
 ![image](https://user-images.githubusercontent.com/54637271/153681874-4736937f-5782-4760-9655-51df409c294e.png)
 
+This function iterates through each VM based on the user inputted filter and grabs each name, ip, power state, max memory, and CPU count. 
+
+It adds these values to a separate dictionary for each host, and then appends that dictionary to a list called host_info
+
+This is returned to main
+
 ## Step 4.2 (continued): Parse that info
 ![image](https://user-images.githubusercontent.com/54637271/153681853-7dcfd480-02b4-4674-a49c-91f1c263e641.png)
+
+Loops through each VM in the list formed by get_host_info and displays vm's information
