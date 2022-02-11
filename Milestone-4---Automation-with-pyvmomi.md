@@ -11,8 +11,8 @@
 ## Step 4: Main gets called
 ![image](https://user-images.githubusercontent.com/54637271/153681813-0c64b12d-42ab-4daf-a4f0-aba458477cf1.png)
 
-## Step 5: Get info regarding all VM hosts
+## Step 4a: Get info regarding all VM hosts
 ![image](https://user-images.githubusercontent.com/54637271/153681874-4736937f-5782-4760-9655-51df409c294e.png)
 
-## Step 6: Parse that info
+## Step 4b: Parse that info
 ![image](https://user-images.githubusercontent.com/54637271/153681853-7dcfd480-02b4-4674-a49c-91f1c263e641.png)
