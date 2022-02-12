@@ -50,3 +50,9 @@ This is returned to main
 ![image](https://user-images.githubusercontent.com/54637271/153681853-7dcfd480-02b4-4674-a49c-91f1c263e641.png)
 
 Loops through each VM in the list formed by get_host_info and displays vm's information
+
+## Code links
+
+Full milestone 4 [code](https://github.com/lkaine24/Tech-Journal/blob/master/SYS350/automation/milestone4.py)
+
+Milestone 4 [info.json](https://github.com/lkaine24/Tech-Journal/blob/master/SYS350/automation/info.json)
