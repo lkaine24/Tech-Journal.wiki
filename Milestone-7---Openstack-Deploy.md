@@ -1,4 +1,4 @@
-** Openstack Installation
+## Openstack Installation
 
 Openstack's installation is very simple. Run the following commands:
 
