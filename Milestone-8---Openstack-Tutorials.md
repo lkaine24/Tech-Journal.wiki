@@ -3,7 +3,7 @@ Professor Paden
 SYS350
 8 March 2022
 
-## Tutorial 2
+## Tutorial 2 - Components
 
 - List all projects
 microstack.openstack server list –all-projects
