@@ -300,5 +300,24 @@ openstack – insecure image create –disk-format qcow2 –min-disk 8 –min-ra
 
 ![image](https://user-images.githubusercontent.com/54637271/158256037-c4739c45-1659-44fa-87ce-3f347dafbfd8.png)
 
+- Delete instance
+
+![image](https://user-images.githubusercontent.com/54637271/158256203-089e94af-cfca-421d-b2fb-c0b67890d0bb.png)
+
+## Tutorial 12 - Teardown
+
+**Disclaimer: I didn't actually execute these commands as I would like to keep my openstack installation if possible**
+
+- First stop microstack
+
+`sudo snap stop microstack`
+
+- Then disable it
+
+`sudo snap disable microstack`
+
+- Uninstall microstack
+
+`sudo snap remove --purge microstack`
 
 
