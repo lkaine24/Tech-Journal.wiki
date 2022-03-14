@@ -276,11 +276,29 @@ openstack – insecure image create –disk-format qcow2 –min-disk 8 –min-ra
 
 ## Tutorial 9 - Instances
 
+- Launch instance
 
+![image](https://user-images.githubusercontent.com/54637271/158255176-9f11e576-37ed-4eb4-8a9c-5c0898173205.png)
 
+- List instances
 
+![image](https://user-images.githubusercontent.com/54637271/158255261-ae1cbf82-7777-4f2a-a3bb-0bbf8b393a9f.png)
 
+- Associate floating IP
 
+![image](https://user-images.githubusercontent.com/54637271/158255491-98dffb12-b5d3-4db2-8e8d-ada0f6d3e850.png)
+
+- Set permissions for keypair
+
+![image](https://user-images.githubusercontent.com/54637271/158255583-2c4e8922-b9a6-4acc-b935-e597e6c216ee.png)
+
+- Attatch security group
+
+![image](https://user-images.githubusercontent.com/54637271/158255802-73c44636-665c-418a-a6ab-6fa5b709d769.png)
+
+- SSH to instance
+
+![image](https://user-images.githubusercontent.com/54637271/158256037-c4739c45-1659-44fa-87ce-3f347dafbfd8.png)
 
 
 
