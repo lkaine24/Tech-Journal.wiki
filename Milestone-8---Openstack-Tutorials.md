@@ -204,4 +204,83 @@ openstack – insecure image create –disk-format qcow2 –min-disk 8 –min-ra
 
 - Assign roles
 
+![image](https://user-images.githubusercontent.com/54637271/158251981-2542c51e-636c-48dc-8a5a-ecdf10359297.png)
+
+# Tutorial 7 Multi-Tenancy
+
+- Create key pair
+
+![image](https://user-images.githubusercontent.com/54637271/158252418-e639dc7a-2a24-4f71-8ef3-774f22c904b2.png)
+
+- List keypairs
+
+![image](https://user-images.githubusercontent.com/54637271/158252534-24b6c3b6-7407-494a-8c9a-36231b177528.png)
+
+# Tutorial 8 - Network
+
+- Create network
+
+![image](https://user-images.githubusercontent.com/54637271/158252941-8e56ba22-e20a-4279-b142-161214294693.png)
+
+- List networks
+
+![image](https://user-images.githubusercontent.com/54637271/158253067-93b8d630-1609-4bc3-acd9-e8f6dd58363e.png)
+
+- Create subnet
+
+![image](https://user-images.githubusercontent.com/54637271/158253360-24827945-8a26-4e21-8bb5-a884173d824b.png)
+
+- List subnets
+
+![image](https://user-images.githubusercontent.com/54637271/158253457-2a0dfde9-38a6-4fe9-902f-c100468ce734.png)
+
+- Create router
+
+![image](https://user-images.githubusercontent.com/54637271/158253584-6da6148b-a7a0-460b-ad74-da4052c30410.png)
+
+- List routers
+
+![image](https://user-images.githubusercontent.com/54637271/158253672-240c6122-c661-47af-9912-4cd958fd15f5.png)
+
+- Set the external network as gateway for the router
+
+![image](https://user-images.githubusercontent.com/54637271/158253838-0414e651-8d38-4b6b-9364-de0e9a4d8b97.png)
+
+- Attach router to mysubnet
+
+![image](https://user-images.githubusercontent.com/54637271/158253940-427702d6-ca29-43a8-9652-8b29eb558d1b.png)
+
+- Allocate floating IP
+
+![image](https://user-images.githubusercontent.com/54637271/158254112-fdb8b296-40a0-4088-b108-978342d6f10c.png)
+
+- List floating IP's
+
+![image](https://user-images.githubusercontent.com/54637271/158254190-1dbdd7c3-e86e-4b66-acd2-6530566ee8b6.png)
+
+- Create security group
+
+![image](https://user-images.githubusercontent.com/54637271/158254302-9572b264-36a7-4aea-9faf-bd63c11d5d89.png)
+
+- List security groups
+
+![image](https://user-images.githubusercontent.com/54637271/158254394-61540357-c125-4729-bf53-1bff6c20d9b5.png)
+
+- Add rule to security group
+
+![image](https://user-images.githubusercontent.com/54637271/158254612-00878b14-c305-4fd5-94fa-74feee63a0fc.png)
+
+- List rules in security group
+
+![image](https://user-images.githubusercontent.com/54637271/158254757-4168f6fd-53b1-4187-bdd3-9f518da9fbfe.png)
+
+## Tutorial 9 - Instances
+
+
+
+
+
+
+
+
 
