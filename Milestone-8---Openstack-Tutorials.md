@@ -148,3 +148,60 @@ openstack – insecure image create –disk-format qcow2 –min-disk 8 –min-ra
 
 ![image](https://user-images.githubusercontent.com/54637271/158247633-41f59b59-e334-4bf8-9687-04f96441a1db.png)
 
+# Tutorial 6 Identities
+
+- Create domain
+
+![image](https://user-images.githubusercontent.com/54637271/158247880-d70de0ea-1f86-4304-9500-b4d0c326d11e.png)
+
+- List domains
+
+![image](https://user-images.githubusercontent.com/54637271/158247938-b3ae3998-4235-4ef8-851b-80df5f845b37.png)
+
+- Create admin user to manage identities
+
+![image](https://user-images.githubusercontent.com/54637271/158248174-9ffe35cb-7589-420e-b4a7-5b688028b47b.png)
+
+- Create role
+
+![image](https://user-images.githubusercontent.com/54637271/158248837-f55f7c47-1791-45ba-90ca-d2d9a9c3de51.png)
+
+- List roles
+
+![image](https://user-images.githubusercontent.com/54637271/158249806-87dd2d74-da0c-4717-818c-9579440ef082.png)
+
+- Create project
+
+![image](https://user-images.githubusercontent.com/54637271/158250077-1e1bb92e-fd2e-4af1-af99-663bd81f8c25.png)
+
+- List projects
+
+![image](https://user-images.githubusercontent.com/54637271/158250160-49f8d87d-0d3f-4143-b7dc-f26df69fdd3e.png)
+
+- Create user
+
+![image](https://user-images.githubusercontent.com/54637271/158250333-5d9b185d-2d83-462d-bb59-d80e65ce57a4.png)
+
+- List users
+
+![image](https://user-images.githubusercontent.com/54637271/158250400-e37e940d-c79e-414f-b7b9-d890bed6fe20.png)
+
+- Create group
+
+![image](https://user-images.githubusercontent.com/54637271/158250732-8ba633b9-600d-4c97-9cb3-48aaa5df9cdc.png)
+
+- List groups
+
+![image](https://user-images.githubusercontent.com/54637271/158250887-2810a22a-0534-49e3-9270-5755b39969de.png)
+
+- Add user to group
+
+![image](https://user-images.githubusercontent.com/54637271/158251051-a6231fd8-89a1-45d2-b93d-914127e25d15.png)
+
+- Assign member role to group on a project
+
+![image](https://user-images.githubusercontent.com/54637271/158251397-d1e55929-2c27-40bd-8352-92a92f96765b.png)
+
+- Assign roles
+
+
