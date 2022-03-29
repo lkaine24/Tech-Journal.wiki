@@ -1,0 +1,50 @@
+## Networking
+
+Create Network
+
+![image](https://user-images.githubusercontent.com/54637271/160508338-d17ac288-3d1f-416c-be5e-05b159b07e3a.png)
+
+Create Subnet
+
+![image](https://user-images.githubusercontent.com/54637271/160508489-801cb07c-ac12-4cfc-8232-1b5414a6e613.png)
+
+Create Router
+
+![image](https://user-images.githubusercontent.com/54637271/160508548-e51b6dd0-ad99-460c-8af0-3028423cefb5.png)
+
+Set external router and adding a subnet to it
+
+![image](https://user-images.githubusercontent.com/54637271/160506233-928459fa-9e4c-42d1-a9ba-705420889ade.png)
+
+Create security group
+
+![image](https://user-images.githubusercontent.com/54637271/160508831-b961ea58-1e6e-452b-b4f5-26e29a5b2106.png)
+
+Add Rules
+
+![image](https://user-images.githubusercontent.com/54637271/160508920-9d749971-5c87-4968-a495-1fe9ac1dba8b.png)
+
+Create Instance. If you want to add it to a project you HAVE to create the instance through the GUI
+
+Make sure you DON'T add a volume
+
+![image](https://user-images.githubusercontent.com/54637271/160511933-c93ddbed-4c42-40fe-9e61-952e5c97db73.png)
+
+Continue through the installer, selecting the network SYS350, and the Security group that you created earlier
+
+Create a keypair called sys350
+
+![image](https://user-images.githubusercontent.com/54637271/160512010-33ceff76-f7ff-40af-b554-91ed7743242d.png)
+
+### Assign floating IP
+
+`IP=$(openstack --insecure floating ip list | tail -n 2 | head -n 1 | awk '{print $4}')`
+
+`openstack --insecure server add floating ip sys350-cirros $IP`
+
+SSH into cirros machine you just created
+
+![image](https://user-images.githubusercontent.com/54637271/160507521-c9faf8b5-e242-4f73-90f4-6d620806b507.png)
+
+
+
