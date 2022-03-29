@@ -46,5 +46,8 @@ SSH into cirros machine you just created
 
 ![image](https://user-images.githubusercontent.com/54637271/160507521-c9faf8b5-e242-4f73-90f4-6d620806b507.png)
 
+### Add image to glance
+
+![image](https://user-images.githubusercontent.com/54637271/160512788-8ae6bab1-1e15-4286-bed1-cda2cdc21b0d.png)
 
 
