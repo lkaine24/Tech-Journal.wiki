@@ -1,4 +1,50 @@
-## Networking
+## Domain and Project
+
+### Set up IP Forwarding
+
+`sudo sysctl -w net.ipv4.ip_forward=1`
+
+### Create domain
+
+`openstack --insecure domain create --description "Lucas' Domain" lucas`
+
+### Update credentials with OpenStack
+
+- Download the admin-rc.sh file from the OpenStack web application
+
+Run the following command:
+
+`source ~/Downloads/admin-openrc.sh`
+
+### Create user with admin powers over the domain created earlier
+
+`openstack --insecure user create --domain lucas --password <password> <admin_username>`
+
+`openstack --insecure role add --domain lucas --user-domain lucas --user <admin_username> admin`
+
+### Enable multi-tenancy
+
+```
+sudo bash -c 'cat > /var/snap/microstack/common/etc/horizon/local_settings.d/_10_enable_multidomain_support.py' << EOF
+
+OPENSTACK_KEYSTONE_MULTIDOMAIN_SUPPORT = True
+
+EOF
+
+sudo snap restart microstack.horizon-uwsgi
+```
+
+### Create a project within the domain
+
+`openstack --insecure project create --domain lucas SYS350`
+
+### Give admin roles to administrator user over the project in the domain
+
+`openstack --insecure role add --project SYS350 --project-domain lucas --user lucas-adm --user-domain lucas member`
+
+`openstack --insecure role add --project SYS350 --project-domain lucas --user lucas-adm --user-domain lucas admin`
+
+## Network
 
 ### Create Network
 
