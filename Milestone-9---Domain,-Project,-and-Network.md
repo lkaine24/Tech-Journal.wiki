@@ -44,6 +44,10 @@ sudo snap restart microstack.horizon-uwsgi
 
 `openstack --insecure role add --project SYS350 --project-domain lucas --user lucas-adm --user-domain lucas admin`
 
+### Create keypair
+
+OpenStack --insecure keypair create --private-key ~/Downloads/sys350.pem --type ssh sys350
+
 ## Network
 
 ### Create Network
