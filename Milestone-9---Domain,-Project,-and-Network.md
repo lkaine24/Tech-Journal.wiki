@@ -113,4 +113,8 @@ SSH into cirros machine you just created
 
 ![image](https://user-images.githubusercontent.com/54637271/160512788-8ae6bab1-1e15-4286-bed1-cda2cdc21b0d.png)
 
+## Reflection
 
+This lab made me re-evaluate my opinion of OpenStack. If done through the command line, unscripted, then creating a domain, network, router etc. takes a long time. This fact really hit me when I tried to launch an instance inside a project through the command line. To my knowledge, and after a few attempts at doing so, it appears that the only way to add an instance to a project is by creating it through the web application itself. This means that it would not be possible to script adding an instance to a project, and it would always have to be done through the GUI. 
+
+What caused me the most trouble was figuring out which commands I had to specify my domain and project for. I had to see the help page of every command I wanted to run before I did so to make sure I specified my domain and project when necessary. Although this isn't a huge problem, it made things a bit more tedious. 
