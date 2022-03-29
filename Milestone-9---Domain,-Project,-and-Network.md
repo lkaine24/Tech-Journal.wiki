@@ -1,30 +1,43 @@
 ## Networking
 
-Create Network
+### Create Network
 
 ![image](https://user-images.githubusercontent.com/54637271/160508338-d17ac288-3d1f-416c-be5e-05b159b07e3a.png)
 
-Create Subnet
+### Create Subnet
 
 ![image](https://user-images.githubusercontent.com/54637271/160508489-801cb07c-ac12-4cfc-8232-1b5414a6e613.png)
 
-Create Router
+### Create Router
 
 ![image](https://user-images.githubusercontent.com/54637271/160508548-e51b6dd0-ad99-460c-8af0-3028423cefb5.png)
 
-Set external router and adding a subnet to it
+### Set external router and adding a subnet to it
 
 ![image](https://user-images.githubusercontent.com/54637271/160506233-928459fa-9e4c-42d1-a9ba-705420889ade.png)
 
-Create security group
+### Create security group
 
 ![image](https://user-images.githubusercontent.com/54637271/160508831-b961ea58-1e6e-452b-b4f5-26e29a5b2106.png)
 
-Add Rules
+### Add Rules
 
+#### SSH
+
+`openstack --insecure security group rule create --remote-ip 0.0.0.0/0 --dst-port 22:22 --protocol TCP --ingress SYS350_SecGroup --project SYS350 --project-domain lucas`
+
+#### RDP
+
+`openstack --insecure security group rule create --remote-ip 0.0.0.0/0 --dst-port 3389:3389 --protocol TCP --ingress SYS350_SecGroup --project SYS350 --project-domain lucas`
+
+#### ICMP
+
+`openstack --insecure security group rule create --remote-ip 0.0.0.0/0 --protocol icmp --ingress SYS350_SecGroup --project SYS350 --project-domain lucas`
+
+#### Output Example (SSH)
 ![image](https://user-images.githubusercontent.com/54637271/160508920-9d749971-5c87-4968-a495-1fe9ac1dba8b.png)
 
-Create Instance. If you want to add it to a project you HAVE to create the instance through the GUI
+### Create Instance. If you want to add it to a project you HAVE to create the instance through the GUI
 
 Make sure you DON'T add a volume
 
