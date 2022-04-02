@@ -1,4 +1,4 @@
-### Download required files
+## Download required files
 
 [Windows Server 2019 ISO](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-server-2019)
 
@@ -6,7 +6,7 @@
 
 [Virtual Machine Manager](https://virt-manager.org/download/)
 
-### Virtual Machine Manager
+## Virtual Machine Manager
 
 Install Virtual Machine Manager and launch it with `sudo virt-manager`
 
@@ -14,7 +14,7 @@ Go to File -> New Virtual Machine. Choose the 2019 ISO you just downloaded
 
 ![image](https://user-images.githubusercontent.com/54637271/161396133-ce23457d-c106-4773-8c23-6dd1587c460b.png)
 
-### Creating VM on virt-manager
+## Creating VM on virt-manager
 
 - On step 3:
 
@@ -30,7 +30,7 @@ Click "Manage" and create a new raw volume with 20-25 GB of storage space. Then 
 
 Check "Customize configuration before install" then click finish
 
-### Customizing VM on virt-manager
+## Customizing VM on virt-manager
 
 You will need 3 disks, 1 VirtIO, and 2 SATA disks.
 
@@ -52,7 +52,7 @@ Make sure the NIC's device model is virtio
 
 ![image](https://user-images.githubusercontent.com/54637271/161396425-f30eea27-db13-426a-97de-892a85f9f218.png)
 
-### Windows Server 2019 Installer
+## Windows Server 2019 Installer
 
 Choose the custom installation option. Load the following drivers:
 
@@ -62,7 +62,7 @@ Choose the custom installation option. Load the following drivers:
 
 Finally, install Windows on Drive 0. 
 
-### Configuring Windows Server 2019
+## Configuring Windows Server 2019
 
 Complete the following checklist:
 
@@ -76,5 +76,5 @@ Complete the following checklist:
 - Download the [cloudbase-init](https://cloudbase.it/downloads/CloudbaseInitSetup_Stable_x64.msi) installer and run through the installation. Check the "Run Cloudbase-Init service as LocalSystem."
 - Finally check both options at the end of the installer to create an image as well as shutdown the VM when it is finished.
 
-### Creating Windows Server 2019 Instance on Openstack
+## Creating Windows Server 2019 Instance on Openstack
 
