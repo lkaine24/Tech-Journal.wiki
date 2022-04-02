@@ -42,12 +42,39 @@ VirtIO -
 
 SATA CDROM 1 -
 
-![image](https://user-images.githubusercontent.com/54637271/161396382-35497715-b06e-4ce7-b3db-201f843ea9ff.png)
+![image](https://user-images.githubusercontent.com/54637271/161396403-429001d1-f260-4660-a51c-bd01d17bf445.png)
 
 SATA CDROM 2 - 
 
+![image](https://user-images.githubusercontent.com/54637271/161396412-15c6b832-2c25-42e3-b280-251be4a679cc.png)
 
+Make sure the NIC's device model is virtio
+
+![image](https://user-images.githubusercontent.com/54637271/161396425-f30eea27-db13-426a-97de-892a85f9f218.png)
+
+### Windows Server 2019 Installer
+
+Choose the custom installation option. Load the following drivers:
+
+- NetKVM -> 2k19 -> amd64
+- viostor -> 2k19 -> amd64
+- vioscsi -> 2k19 -> amd64
+
+Finally, install Windows on Drive 0. 
 
 ### Configuring Windows Server 2019
 
+Complete the following checklist:
+
+- Set timezone to EST
+- Set updates to manual
+- Run `Enable-NetFirewallRule -name RemoteDesktop-UserMode-In-TCP`
+- Goto Start->Settings, search for Remote Desktop, and check the box for allowing remote connections
+- Run `Set-ExecutionPolicy Unrestricted`
+- Find the virtio drivers, they should be on another drive called `virtio-win-gt-x64`. Run through the installer
+- In the same location should be an installer named `virtio-win-guest-tools`. Run through that installer as well
+- Download the [cloudbase-init](https://cloudbase.it/downloads/CloudbaseInitSetup_Stable_x64.msi) installer and run through the installation. Check the "Run Cloudbase-Init service as LocalSystem."
+- Finally check both options at the end of the installer to create an image as well as shutdown the VM when it is finished.
+
 ### Creating Windows Server 2019 Instance on Openstack
+
