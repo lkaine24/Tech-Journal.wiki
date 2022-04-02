@@ -16,19 +16,19 @@ Go to File -> New Virtual Machine. Choose the 2019 ISO you just downloaded
 
 ## Creating VM on virt-manager
 
-- On step 3:
+On step 3:
 
-**CPUs: 2**
+- **CPUs: 2**
 
-**RAM 4096 MiB:**
+- **RAM 4096 MiB:**
 
-- On step 4:
+On step 4:
 
-Click "Manage" and create a new raw volume with 20-25 GB of storage space. Then choose the volume
+- Click "Manage" and create a new raw volume with 20-25 GB of storage space. Then choose the volume
 
-- On step 5:
+On step 5:
 
-Check "Customize configuration before install" then click finish
+- Check "Customize configuration before install" then click finish
 
 ## Customizing VM on virt-manager
 
@@ -36,15 +36,15 @@ You will need 3 disks, 1 VirtIO, and 2 SATA disks.
 
 ![image](https://user-images.githubusercontent.com/54637271/161396336-1ea27976-b935-40ba-839d-c24e3af7d64b.png)
 
-VirtIO -
+**VirtIO:**
 
 ![image](https://user-images.githubusercontent.com/54637271/161396364-5d311449-8b49-43e8-a573-13e35df3b67a.png)
 
-SATA CDROM 1 -
+**SATA CDROM 1**
 
 ![image](https://user-images.githubusercontent.com/54637271/161396403-429001d1-f260-4660-a51c-bd01d17bf445.png)
 
-SATA CDROM 2 - 
+**SATA CDROM 2** 
 
 ![image](https://user-images.githubusercontent.com/54637271/161396412-15c6b832-2c25-42e3-b280-251be4a679cc.png)
 
