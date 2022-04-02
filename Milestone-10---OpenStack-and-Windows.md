@@ -78,3 +78,32 @@ Complete the following checklist:
 
 ## Creating Windows Server 2019 Instance on Openstack
 
+Upload the image created by sysprep to Openstack:
+
+```
+openstack –-insecure image create -–disk-format raw -–min-disk 20 -–min-ram 512 -–file <path-to-image> win2k19
+```
+
+Create an instance with the image:
+
+```
+openstack --insecure server create --flavor m1.medium --image win2k19 --network SYS350 --key-name sys350 "Windows Server 2019"
+``` 
+
+Attach a Security Group to the instance:
+
+```
+openstack --insecure server add security group win2k19 sys350
+```
+
+Associate a floating IP to this instance through the GUI
+
+Get the admin password using nova:
+
+`nova --insecure get-password "Windows Server 2019" 2>/dev/null | base64 -d | openssl rsautl -decrypt -inkey keys/sys350.key`
+
+Use an RDP client such as Remmina to RDP into your Windows Server Instance
+
+## Reflection
+
+This was much more tedious than deploying Windows Server 2019 on vSphere. All you had to do was download it via wget into the datastore and you were pretty much good to go. To prep the image for OpenStack, there were several installers that you have to run through to get the image prepped. It wasn't difficult, it just took longer than it would on vSphere.
