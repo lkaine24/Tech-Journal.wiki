@@ -15,3 +15,9 @@ Add Roles and Features -> HyperV
 ## Create and configure PFsense
 
 ## Import and Configure Windows 11 Host
+
+
+
+```
+i didn't feel like filling the rest out
+```
