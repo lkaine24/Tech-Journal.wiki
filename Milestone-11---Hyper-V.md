@@ -26,6 +26,28 @@ Select "New virtual network switch". Create an external and internal switch. The
 
 ## Install WAC
 
+I have created the relevant documentation regarding the installation of Windows Admin Center [here](https://github.com/lkaine24/Tech-Journal/wiki/Windows-Admin-Center)
+
 ## Create and configure PFsense
 
+Download the pfsense iso [here](https://www.pfsense.org/download/)
+
+Create a new virtual machine by opening Hyper-V Manager, right-clicking on your Hyper-V host, and selecting new -> virtual machine
+
+** Anything that I don't mention specifically can be left default **
+
+In the Specify Generation step, select Generation 1
+
+In the Installation Options step, select "Install an operating system from a bootable CD/DVD-ROM"
+
+Select the pfsense ISO that you downloaded earlier
+
+Once you finish, do not boot the VM until you've added another network interface. This will allow both the WAN and LAN interface to be assigned once pfsense is installed
+
+After it is installed, assign the wan and lan interfaces like normal, and enable DHCP for the LAN subnet
+
 ## Import and Configure Windows 11 Host
+
+Download the pfsense iso [here](https://www.pfsense.org/download/)
+
+Create a new virtual machine by opening Hyper-V Manager, right-clicking on your Hyper-V host, and selecting new -> virtual machine
