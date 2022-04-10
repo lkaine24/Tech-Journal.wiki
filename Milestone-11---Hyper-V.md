@@ -46,7 +46,7 @@ Once you finish, do not boot the VM until you've added another network interface
 
 After it is installed, assign the wan and lan interfaces like normal, and enable DHCP for the LAN subnet
 
-## Import and Configure Windows 11 Host
+## Create and Configure Windows 11 Host
 
 Download the pfsense iso [here](https://developer.microsoft.com/en-us/windows/downloads/virtual-machines/)
 
