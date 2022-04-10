@@ -63,3 +63,7 @@ In the Configure Networking step, select the internal switch that you created ea
 In the Connect Virtual Hard Disk step, select the virtual hard disk included in the zipped Windows 11 download
 
 After you finish with the New Virtual Machine Wizard, Windows 11 should boot normally and because you enabled DHCP earlier it will also pick up an IP address
+
+## Reflection
+
+Hyper-V was simple and quick to install. I have a bit of experience with Windows Server, so adding Hyper-V through server manager was a breeze. The most difficult part was setting up the Virtual Switches. It just took a bit of clicking around before I found the Virtual Switch Manager. Creating virtual machines is quick and easy, and no vmware-tools installation is needed.
