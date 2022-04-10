@@ -48,6 +48,18 @@ After it is installed, assign the wan and lan interfaces like normal, and enable
 
 ## Import and Configure Windows 11 Host
 
-Download the pfsense iso [here](https://www.pfsense.org/download/)
+Download the pfsense iso [here](https://developer.microsoft.com/en-us/windows/downloads/virtual-machines/)
 
 Create a new virtual machine by opening Hyper-V Manager, right-clicking on your Hyper-V host, and selecting new -> virtual machine
+
+** Anything that I don't mention specifically can be left default **
+
+In the Specify Generation step, select Generation 1
+
+In the Assign Memory step, give it at least 4 GB of memory
+
+In the Configure Networking step, select the internal switch that you created earlier
+
+In the Connect Virtual Hard Disk step, select the virtual hard disk included in the zipped Windows 11 download
+
+After you finish with the New Virtual Machine Wizard, Windows 11 should boot normally and because you enabled DHCP earlier it will also pick up an IP address
