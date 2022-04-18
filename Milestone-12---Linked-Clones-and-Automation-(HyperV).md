@@ -42,3 +42,22 @@ Get-VM <VM_NAME> | Get-VMNetworkadapter | Connect-VMNetworkadapter -SwitchName <
 
 ## Automating Linked Clone creation with PowerShell
 
+Set the parent path
+
+```
+$path = <PATH_TO_HARD_DISKS>
+
+Set-ItemProperty -Path $path\<HARD_DISK> -Name IsReadOnly -Value $true
+
+$readonly = Get-ItemProperty -Path $path\<HARD_DISK> | Select-Object IsReadOnly
+
+if ( $readonly )
+{
+    New-VHD -ParentPath $path\<HARD_DISK> -Path $path\<NEW_HARD_DISK> -Differencing
+}
+
+New-VM -Generation 1 -Name <NEW_VM_NAME> -MemoryStartupbytes 4GB -VHDPath $path\<NEW_HARD_DISK>
+
+```
+
+## Reflection
