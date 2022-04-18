@@ -22,19 +22,19 @@ Finally, just create a new VM using the new hard disk
 
 ## Interacting with HyperV with PowerShell
 
-** Stop a VM **
+**Stop a VM**
 
 `Stop-VM -Name <VM_NAME>`
 
-** Take a checkpoint of a VM **
+**Take a checkpoint of a VM**
 
 `Checkpoint-VM -Name <VM_NAME> -SnapshotName <SNAPSHOT_NAME>`
 
-** Start a VM **
+**Start a VM**
 
 `Start-VM -Name <VM_NAME>`
 
-** Switch a VM's network adapter **
+**Switch a VM's network adapter**
 
 Credit to https://thomasmaurer.ch/2016/01/change-hyper-v-vm-switch-of-virtual-machines-using-powershell/
 
