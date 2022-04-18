@@ -61,3 +61,5 @@ New-VM -Generation 1 -Name <NEW_VM_NAME> -MemoryStartupbytes 4GB -VHDPath $path\
 ```
 
 ## Reflection
+
+Automation with PowerShell for Hyper-V was definitely easier than using pyvmomi. The commands here are straightforward, easy to understand, and easy to write. It also appears as though there is a larger community surrounding the usage of Powershell to automate Hyper-V so it isn't too difficult to do research on many different Hyper-V operations. 
