@@ -101,3 +101,5 @@ function switchadapters($filter) {
 
 }
 ```
+
+Look at the full script [here](https://github.com/lkaine24/Tech-Journal/blob/master/SYS350/milestone13.ps1)
