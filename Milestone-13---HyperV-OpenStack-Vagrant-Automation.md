@@ -5,9 +5,9 @@ In this lab the goal was to create 6 functions that could do several different o
 ```
 function poweron($filter) {
 
-Start-VM $filter
+    Start-VM $filter
 
-Write-Host "$vm_name started!"
+    Write-Host "$vm_name started!"
 
 }
 ```
@@ -17,9 +17,9 @@ Write-Host "$vm_name started!"
 ```
 function poweroff($filter) {
 
-Stop-VM $filter
+    Stop-VM $filter
 
-Write-Host "$vm_name stopped!"
+    Write-Host "$vm_name stopped!"
 
 }
 ```
@@ -29,9 +29,9 @@ Write-Host "$vm_name stopped!"
 ```
 function snapshot($filter) {
 
-$snap_name = Read-Host "What would you like to name this snapshot"
+    $snap_name = Read-Host "What would you like to name this snapshot"
 
-Checkpoint-VM -Name $filter -SnapshotName $snap_name
+    Checkpoint-VM -Name $filter -SnapshotName $snap_name
 
 }
 ```
@@ -41,15 +41,15 @@ Checkpoint-VM -Name $filter -SnapshotName $snap_name
 ```
 function restore($filter) {
 
-Write-Host "Current Snapshots:"
+    Write-Host "Current Snapshots:"
 
-$snaps = Get-VMSnapshot -VMName $filter | Select-Object VMName, Name
+    $snaps = Get-VMSnapshot -VMName $filter | Select-Object VMName, Name
 
-Write-Host $snaps.Name
+    Write-Host $snaps.Name
 
-$snap_name = Read-Host "Which snapshot would you like to restore to?"
+    $snap_name = Read-Host "Which snapshot would you like to restore to?"
 
-Restore-VMSnapshot -Name $snap_name -VMName $filter
+    Restore-VMSnapshot -Name $snap_name -VMName $filter
 
 }
 ```
