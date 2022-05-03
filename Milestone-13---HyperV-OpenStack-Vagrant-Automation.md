@@ -57,6 +57,7 @@ Restore-VMSnapshot -Name $snap_name -VMName $filter
 ## Function 5: Change CPU count
 
 ```
+function changecpu($filter) {
 
     $currentcpucount = Get-VMProcessor $filter | Select-Object -Expand Count
 
