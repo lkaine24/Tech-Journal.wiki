@@ -1,5 +1,63 @@
 In this lab the goal was to create 6 functions that could do several different operations on VM's. I chose to automate HyperV with powershell.
 
+# Read-Only Functions
+
+## Get Info
+```
+function getinfo {
+
+    $vms = Get-VM
+
+    Write-Host "--------------------"
+
+    foreach ($vm in $vms) {
+
+    $vm_name = $vm.Name.ToString()
+    $vm_net = $vm.NetworkAdapters.IPAddresses
+    $vm_state = $vm.State
+
+    Write-Host "Name: $vm_name"
+    Write-Host "NetInfo: $vm_net"
+    Write-Host "PowerState: $vm_state"
+    Write-Host "--------------------"
+
+}
+}
+```
+
+## Extra Info
+```
+function extrainfo {
+
+    $vms = Get-VM | Select-Object *
+
+    Write-Host "--------------------"
+
+    foreach ($vm in $vms) {
+
+    # Grab info
+    $vm_name = $vm.Name.ToString()
+    $vm_id = $vm.VMId
+    $vm_status = $vm.Status
+    $vm_generation = $vm.Generation
+    $vm_uptime = $vm.Uptime
+    $vm_config = $vm.ConfigurationLocation
+
+    # Write info to terminal
+    Write-Host "Name: $vm_name"
+    Write-Host "Id: $vm_id"
+    Write-Host "Status: $vm_status"
+    Write-Host "Generation: $vm_generation"
+    Write-Host "Uptime: $vm_uptime"
+    Write-Host "Config Location: $vm_config"
+    Write-Host "--------------------"
+
+}
+}
+```
+
+# Other Functions
+
 ## Function 1: Power On
 
 ```
